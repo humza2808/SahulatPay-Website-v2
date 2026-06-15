@@ -1,0 +1,245 @@
+
+.Cookies-Section{
+    background-color: #F3EFEB;
+    /* font-family: 'Outfit'; */
+    text-align: left;
+    color: #1E1E1E;
+}
+.cookies-wrapper{
+    width: 1222px;
+    margin: auto;
+    padding: 250px 0px 250px 0px;
+    /* margin: 100px 0px; */
+    
+}
+.p-main-heading{
+    font-size: 140px;
+    font-weight: 500;
+    letter-spacing: -4px;
+}
+
+.p-sec-heading{
+    font-size: 28px;
+    letter-spacing: -1px;
+    padding-top: 20px;
+    color: #1E1E1E;
+}
+
+.p-main-para{
+    font-size: 30px;
+    font-family: 'sohne-regular';
+    letter-spacing: -1px;
+    margin-top: 80px ;
+}
+
+.p-section{
+    margin-top: 60px;
+
+}
+
+.sec-heading{
+    font-size: 40px;
+    font-family: 'arizona mix';
+    font-weight: 400;
+    margin: 20px 0px;
+}
+
+.sec-p{
+    /* margin-top: 20px; */
+    font-size: 28px;
+    font-family: 'Sohne-regular';
+    font-weight: 200;
+    letter-spacing: 0.4px;
+}
+
+li{
+    margin-top: 10px;
+    font-size: 30px;
+    font-family: 'Sohne-regular';
+    font-weight: 200;
+}
+
+.cookies-table{
+    margin-top: 40px;
+    font-family: 'sohne-light';
+    font-weight: 300;
+    font-size: 24px;
+    color: #1E1E1E;
+    
+}
+
+
+.Cookies-t-head{
+    width: 70%;
+}
+
+
+
+/* ==================================================
+   COOKIES PAGE RESPONSIVE
+   Large phones / tablets portrait
+   481px - 768px
+================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+.cookies-wrapper {
+    width: 90%;
+    padding: 8rem 1rem 4.5rem 1rem;
+  }
+
+  .p-main-heading {
+    font-size: 3.7rem !important;  /* chhota */
+    line-height: 1;
+    letter-spacing: -0.15rem !important;
+  }
+
+  .p-sec-heading {
+    font-size: 1.6rem !important;
+    padding-top: 0.5rem;
+  }
+
+  .p-main-para {
+    font-size: 1.6rem !important;
+    margin-top: 1.25rem;
+  }
+
+  .p-section {
+    margin-top: 1.75rem;
+  }
+
+  .sec-heading {
+    font-size: 2rem !important;
+  }
+
+  .sec-p {
+    font-size: 1.6rem !important;
+  }
+ul{
+    padding: 0rem 1.3rem;
+
+}
+  li {
+    font-size: 1.6rem !important;
+    margin-top: 0.4rem;
+  }
+
+  .cookies-table {
+    font-size: 0.95rem;
+  }
+
+  .Cookies-t-head {
+    width: 100%;
+  }
+}
+
+/* ==================================================
+   COOKIES PAGE RESPONSIVE
+   Normal phones
+   376px - 480px
+================================================== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .cookies-wrapper {
+    width: 90%;
+    padding: 8rem 1rem 4.5rem 1rem;
+  }
+
+  .p-main-heading {
+    font-size: 3.5rem !important;  /* chhota */
+    line-height: 1;
+    letter-spacing: -0.15rem !important;
+  }
+
+  .p-sec-heading {
+    font-size: 1.4rem !important;
+    padding-top: 0.5rem;
+  }
+
+  .p-main-para {
+    font-size: 1.4rem !important;
+    margin-top: 1.25rem;
+  }
+
+  .p-section {
+    margin-top: 1.75rem;
+  }
+
+  .sec-heading {
+    font-size: 1.8rem !important;
+  }
+
+  .sec-p {
+    font-size: 1.4rem !important;
+  }
+ul{
+    padding: 0rem 1.2rem;
+
+}
+  li {
+    font-size: 1.4rem !important;
+    margin-top: 0.4rem;
+
+  }
+
+  .cookies-table {
+    font-size: 0.95rem;
+  }
+
+  .Cookies-t-head {
+    width: 100%;
+  }
+}
+
+/* ==================================================
+   COOKIES PAGE RESPONSIVE
+   Small phones
+   max-width: 375px
+================================================== */
+@media (max-width: 375px) {
+  .cookies-wrapper {
+    width: 90%;
+    padding: 7rem 1rem 4.5rem 1rem;
+  }
+
+  .p-main-heading {
+    font-size: 3.1rem !important;  /* chhota */
+    line-height: 1;
+    letter-spacing: -0.18rem !important;
+  }
+
+  .p-sec-heading {
+    font-size: 1.2rem !important;
+    padding-top: 0.5rem;
+  }
+
+  .p-main-para {
+    font-size: 1.2rem !important;
+    margin-top: 1.25rem;
+  }
+
+  .p-section {
+    margin-top: 1.75rem;
+  }
+
+  .sec-heading {
+    font-size: 1.6rem !important;
+  }
+
+  .sec-p {
+    font-size: 1.2rem !important;
+  }
+ul{
+    padding: 0rem 1rem;
+
+}
+  li {
+    font-size: 1.2rem !important;
+    margin-top: 0.4rem;
+  }
+
+  .cookies-table {
+    font-size: 0.95rem;
+  }
+
+  .Cookies-t-head {
+    width: 100%;
+  }
+}

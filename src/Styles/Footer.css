@@ -1,0 +1,461 @@
+.footer {
+  background-color: #111;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100vh; /* min-height ko height kar dein */
+  box-sizing: border-box; 
+  padding: 20px 0 0 60px; /* Padding setup */
+  position: relative;  /* sticky remove karo */
+  overflow: hidden;
+}
+
+.footer-top{
+    display: grid;
+    grid-template-columns: 60fr 40fr;
+    padding: 50px 0px 0 260px;
+
+}
+
+.top-left {
+  /* max-width: 400px; */
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 120px;
+}
+
+.footer-heading {
+  font-size: 80px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.footer-address,
+.footer-phone {
+  margin: 40px 0;
+  font-size: 18px;
+  font-family: 'Sohne-regular';
+  font-weight: 400;
+  color: #F3EFEB;
+}
+
+.footer-policies span {
+  margin-right: 15px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #888;
+}
+
+.footer-links {
+  display: flex;
+  gap: 120px;
+
+}
+
+.footer-section h4 {
+  font-size: 12px;
+  margin-bottom: 22px;
+  color: #F3EFEB;
+  
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 1px;
+  font-size: 36px;
+  color: #F3EFEB;
+  cursor: pointer;
+  font-family:  'arizona mix';
+    /* font-weight:200; */
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+/* Jab poori list par hover ho */
+.footer-section ul:hover li {
+  color: #979090;   /* sab grey */
+}
+
+/* Jis li par actual hover ho woh black */
+.footer-section ul li:hover {
+  color: #F3EFEB;
+}
+
+.footer-policies {
+display: flex;
+justify-content: space-between;
+padding: 10px;
+}
+
+.footer-policies p {
+  font-size: 12px;
+  font-weight: 400;
+  padding-right: 160px;
+  color: #F3EFEB;
+  letter-spacing: 2px;
+ font-family: 'Sohne-light';
+
+}
+.policy-links a {
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 400;
+  color: #F3EFEB;
+  text-decoration: none;   /* 👈 span jesa look */
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  padding-right: 20px;
+}
+
+.policy-links a:hover {
+  opacity: 0.7;
+}
+
+
+.footer-brand {
+  font-size: 280px;
+  font-family: 'Sohne-extraBold';
+  margin: 0;
+  line-height: 0.8; 
+  letter-spacing: -5px;
+  /* Gradient Logic */
+  background: linear-gradient(
+    /* to right,  */
+    #1a1d18 10%, 
+    #e0ff98 100%, 
+    #1a1d18 10%
+  );
+  -webkit-background-clip: text; /* Text ke andar background dikhane ke liye */
+  -webkit-text-fill-color: transparent; /* Original color transparent karna lazmi hai */
+  
+}
+
+
+
+
+
+/* ==================================================
+   FOOTER RESPONSIVE
+   Large phones / tablets portrait
+   481px - 768px
+================================================== */
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .footer {
+    height: auto;
+    min-height: 100vh;
+    padding: 4.5rem 2rem 0;
+    overflow: hidden;
+  }
+
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    gap: 4rem;
+  }
+
+  .top-left {
+    margin-bottom: 0;
+    gap: 3rem;
+  }
+
+  .footer-heading {
+    font-size: 4.5rem;
+    line-height: 0.95;
+    margin: 0;
+    letter-spacing: -0.18rem;
+  }
+
+  .footer-address,
+  .footer-phone {
+    margin: 1.5rem 0;
+    font-size: 1.125rem;
+    line-height: 1.35;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+
+  .footer-section h4 {
+    font-size: 0.8rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .footer-section ul li {
+    font-size: 2.25rem;
+    line-height: 1.1;
+    margin-bottom: 0.25rem;
+  }
+
+  .footer-bottom {
+    margin-top: 3rem;
+  }
+
+  .footer-policies {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 0;
+  }
+
+  .policy-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.875rem 1.25rem;
+  }
+
+  .policy-links a {
+    font-size: 0.75rem;
+    padding-right: 0;
+    letter-spacing: 0.0625rem;
+  }
+
+  .footer-policies p {
+    font-size: 0.75rem;
+    padding-right: 0;
+    letter-spacing: 0.12rem;
+    margin: 0;
+  }
+
+  .footer-brand {
+    display: block;
+    font-size: 6rem;
+    width: 100%;
+    letter-spacing: -0.52rem;
+    margin: 2rem 0 ;
+    padding: 0;
+    color: #fff !important;
+    opacity: 1 !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    text-align: center;
+  }
+}
+
+/* ==================================================
+   FOOTER RESPONSIVE
+   Normal phones
+   376px - 480px
+================================================== */
+
+@media (min-width: 376px) and (max-width: 480px) {
+  .footer {
+    height: auto;
+    min-height: 110vh;
+    padding: 4rem 1.5rem 0;
+    overflow: hidden;
+  }
+
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    gap: 3.5rem;
+  }
+
+  .top-left {
+    margin-bottom: 0;
+    gap: 2.5rem;
+  }
+
+  .footer-heading {
+    font-size: 3.6rem;
+    line-height: 0.95;
+    margin: 0;
+    letter-spacing: -0.16rem;
+  }
+
+  .footer-address,
+  .footer-phone {
+    margin: 1.25rem 0;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-section h4 {
+    font-size:1.2rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer-section ul li {
+    font-size: 1rem;
+    line-height: 1.08;
+    height: 2rem;
+  }
+
+  .footer-bottom {
+    margin-top: 2rem;
+  }
+
+  .footer-policies {
+    display: flex;
+    flex-direction: column;
+    gap: 1.125rem;
+    padding: 0;
+  }
+
+  .policy-links {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem 0.55rem;
+  }
+
+  .policy-links a {
+    font-size: 0.8rem;
+    padding-right: 0;
+    letter-spacing: 0.0625rem;
+  }
+
+  .footer-policies p {
+    font-size: 0.7rem;
+    padding-right: 0;
+    letter-spacing: 0.1rem;
+    margin-top: 3rem ;
+    text-align: center;
+  }
+
+
+.footer-brand {
+  display: block;
+  font-size: 58px;
+  width: 100%;
+  margin: auto;
+  letter-spacing: -0.22rem;
+  padding: 1rem 0rem;
+  color: #fff !important;
+  opacity: 1 !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  text-align: center;  /* ✅ yeh add karo */
+}
+
+}
+
+/* ==================================================
+   FOOTER RESPONSIVE
+   Small phones
+   max 375px
+================================================== */
+
+@media (max-width: 375px) {
+  .footer {
+    height: auto;
+    min-height: 100vh;
+    padding: 3.5rem 1.25rem 0;
+    overflow: hidden;
+  }
+
+  .footer-top {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    gap: 3rem;
+  }
+
+  .top-left {
+    margin-bottom: 0;
+    gap: 2.25rem;
+  }
+
+  .footer-heading {
+    font-size: 3.1rem;
+    line-height: 0.95;
+    margin: 0;
+    letter-spacing: -0.14rem;
+  }
+
+  .footer-address,
+  .footer-phone {
+    margin: 1rem 0;
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem;
+  }
+
+  .footer-section h4 {
+    font-size: 0.7rem;
+    margin-bottom: 0.875rem;
+  }
+
+  .footer-section ul li {
+    font-size: 1.55rem;
+    line-height: 1.08;
+    margin-bottom: 0.25rem;
+  }
+
+  .footer-bottom {
+    margin-top: 3.5rem;
+  }
+
+  .footer-policies {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0;
+  }
+
+  .policy-links {
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    gap: 0.625rem 0.875rem;
+  }
+
+  .policy-links a {
+    font-size: 0.65rem;
+    padding-right: 0;
+    letter-spacing: 0.05rem;
+  }
+
+  .footer-policies p {
+    font-size: 0.65rem;
+    padding-right: 0;
+    letter-spacing: 0.08rem;
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  .footer-brand {
+    display: block;
+    font-size: 3.6rem;
+    text-align: center;
+    width: 100%;
+    /* letter-spacing: -rem; */
+    margin: 1rem 0rem ;
+    padding: 0;
+    color: #fff !important;
+    opacity: 1 !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    text-align: center;
+  }
+
+}

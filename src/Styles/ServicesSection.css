@@ -1,0 +1,306 @@
+.services-section {
+  height: 200vh;
+  display: grid;
+  grid-template-columns: 40% 44% 16%;
+  padding: 400px 80px;
+  background-color: #1c1c1c;
+  position: relative;
+
+}
+
+/* LEFT */
+.services-left {
+  position: sticky;
+  top: 50%;
+  transform: translateY(-80%);
+  height: fit-content;
+  /* padding-top: 200px; */
+}
+
+.services-left p {
+  font-size: 36px;
+  color: #F3EFEB;
+  font-family: 'arizona mix';
+  font-weight: 300;
+  letter-spacing: -1px;
+  
+}
+
+.services-cr-wrapper {
+  display: contents;
+}
+
+
+/* CENTER */
+.services-center {
+  display: flex;
+  flex-direction: column;
+  gap:30px;
+  padding-left: 100px;
+  /* padding-top: -120px; */
+  /* background-color: #F3EFEB; */
+  /* position: sticky; */
+  /* width:1000px */
+}
+
+.services-center h1 {
+  font-size: 76px;
+  font-weight: 500;
+  margin: 0;
+  padding:0;
+  /* opacity: 0.6; */
+  letter-spacing: -4px;
+  line-height: 1.1;
+  color: #ffffff;
+  transition: all 0.5s ease;
+  z-index: 1;
+
+}
+
+/* RIGHT */
+.services-right {
+  position: sticky !important;
+  top: 50%;
+  transform: translateY(-50%);
+  height: fit-content;
+  
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-icon {
+  width: 120px;  /* Adjust this size as needed */
+  height: 120px;
+  object-fit: contain;  /* Ensures the image keeps its aspect ratio */
+  color: #c8ff72;
+}
+
+.list{
+  display: flex;
+  background-color: #c8ff72;
+}
+
+/* Active service highlight for the center section */
+.services-center h1.active {
+  color: #c8ff72; /* Yellow color for active service */
+  transform: scale(1); /* Slightly scale up for better emphasis */
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.inline-logo{
+  display:none
+}
+
+/* 
+===============================================
+RESPONSIVE 
+==================================================
+*/
+/* Desktop pe bilkul koi effect nahi */
+
+/* ==================================================
+   481px - 768px
+================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .services-section {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 110vh !important;
+    padding: 70px 36px 50px;
+    overflow: visible;
+  }
+
+  .services-left {
+    position: relative;
+    top: unset;
+    transform: none;
+    padding-bottom: 24px;
+  }
+
+  .services-left p {
+    font-size: 30px;
+  }
+
+  .services-cr-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    flex: 1;
+  }
+
+  .services-center {
+    flex: 1;
+    padding-left: 0;
+    width: auto;
+    gap: 0;
+  }
+
+  .services-center h1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 48px;
+    letter-spacing: -2px;
+    line-height: 1;
+    width: 100%;
+  }
+
+  .inline-logo {
+    display: block;
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    flex-shrink: 0;
+  }
+
+  .services-center h1.active .inline-logo {
+    opacity: 1;
+  }
+
+  .services-right {
+    display: none;
+  }
+}
+
+@media (min-width: 376px) and (max-width: 480px) {
+  .services-section {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 110vh !important;
+    padding: 60px 22px 40px;
+    overflow: visible;
+  }
+
+  .services-left {
+    position: relative;
+    top: unset;
+    transform: none;
+    padding-bottom: 20px;
+  }
+
+  .services-left p {
+    font-size: 26px;
+  }
+
+  .services-cr-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    flex: 1;
+  }
+
+  .services-center {
+    flex: 1;
+    padding-left: 0;
+    width: auto;
+    gap: 0;
+  }
+
+  /* har h1 flex row — name left, logo right */
+  .services-center h1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 38px;
+    letter-spacing: -1.5px;
+    line-height: 1;
+    /* padding: 6px 0; */
+    width: 100%;
+  }
+
+  /* inline logo */
+  .inline-logo {
+    display: block;
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    flex-shrink: 0;
+  }
+
+  .services-center h1.active .inline-logo {
+    opacity: 1;
+  }
+
+  /* desktop right hide */
+  .services-right {
+    display: none;
+  }
+}
+
+
+/* ==================================================
+   max 375px
+================================================== */
+@media (max-width: 375px) {
+  .services-section {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 110vh !important;
+    padding: 50px 18px 36px;
+    overflow: visible;
+  }
+
+  .services-left {
+    position: relative;
+    top: unset;
+    transform: none;
+    padding-bottom: 16px;
+  }
+
+  .services-left p {
+    font-size: 22px;
+  }
+
+  .services-cr-wrapper {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    flex: 1;
+  }
+
+  .services-center {
+    flex: 1;
+    padding-left: 0;
+    width: auto;
+    gap: 0;
+  }
+
+  .services-center h1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 30px;
+    letter-spacing: -1.2px;
+    line-height: 1;
+    width: 100%;
+  }
+
+  .inline-logo {
+    display: block;
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    flex-shrink: 0;
+  }
+
+  .services-center h1.active .inline-logo {
+    opacity: 1;
+  }
+
+  .services-right {
+    display: none;
+  }
+}

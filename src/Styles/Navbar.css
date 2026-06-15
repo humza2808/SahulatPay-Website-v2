@@ -1,0 +1,390 @@
+
+
+/* new */
+
+body,
+html {
+  margin: 0 !important;
+  padding: 0 !important;
+  font-family: "sohne-bold";
+  scroll-behavior: smooth;
+  background: #e6e2d3;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+.scroll-container {
+  max-height: fit-content;
+  position: relative;
+}
+/* ================= NAVBAR ================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: transparent;
+  padding: 0;
+}
+
+.nav-left,
+.nav-center,
+.nav-right {
+  pointer-events: auto;
+}
+
+.hero-wrapper,
+.section2,
+.section3,
+.section4 {
+  overflow: visible;
+}
+
+.menu-icon {
+  line-height: 8px;
+  font-size: 22px;
+  align-items: center;
+}
+
+.menu-btn {
+  background: #e0ff98;
+  /* background:#F5D1F3 */
+ ;
+  border: none;
+  border-bottom-right-radius: 25px;
+  padding: 20px 40px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: "Outfit";
+  font-weight: 500;
+  font-size: 16px;
+  width: 160px;
+  height: 60px;
+}
+
+
+.nav-logo {
+  height: 35px;
+   transition: opacity 0.4s ease;
+  /* backdrop-filter: blur(0px); */
+  /* mix-blend-mode: multiply; */
+}
+
+
+.download-btn {
+  background: #e0ff98;
+  /* background: #F5D1F3; */
+  border: none;
+  padding: 20px 30px;
+  border-bottom-left-radius: 25px;
+  cursor: pointer;
+  font-family: "Outfit";
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* ================= HAMBURGER ================= */
+
+.hamburger-btn {
+  background: #e0ff98;
+    /* background: #F5D1F3; */
+
+  border: none;
+  border-bottom-left-radius: 25px;
+  width: 90px;
+  height: 60px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1002;
+}
+
+.hamburger-icon {
+  font-size: 26px;
+  line-height: 1;
+  color: #101417;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+}
+
+.close-icon {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* ================= OVERLAY MENU ================= */
+
+.menu-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.menu-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: #e0ff98;
+
+  width: 150vw;
+  height: 120vh;
+  margin-left: -140px;
+  margin-top: -43px;
+  transform-origin: top left;
+}
+
+.menu-content {
+  position: relative;
+  z-index: 1;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.menu-links {
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  align-items: flex-end;
+  padding: 40px 40px;
+}
+
+.menu-links a {
+  text-align: right;
+  font-size: 80px;
+  font-weight: 550;
+  text-decoration: none;
+  color: #101417;
+  font-family: "Sohne-bold";
+  letter-spacing: -3px;
+  text-transform: capitalize;
+  line-height: 1.2;
+  transition: color 0.4s ease;
+}
+
+.menu-links:hover a {
+  color: #788957;
+}
+
+.menu-links a:hover {
+  color: #101417;
+}
+
+
+
+/* ==================================================
+   NAVBAR RESPONSIVE
+================================================== */
+
+@media (max-width: 768px) {
+  /* Hamburger button styling */
+  .hamburger-btn {
+    background: #e0ff98;
+    border: none;
+    border-bottom-left-radius: 25px;
+    padding: 20px 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hamburger-icon {
+    font-size: 28px;
+    line-height: 1;
+  }
+
+  /* Overlay — full screen, right se */
+  .menu-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: auto;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #e0ff98;
+  }
+
+  /* Links left pe */
+  .menu-content {
+    justify-content: flex-start;
+    align-items: flex-end;
+  }
+
+  .menu-links {
+    width: 100%;
+    padding: 100px 24px 40px;
+    align-items: flex-start;
+  }
+
+  .menu-links a {
+    text-align: left;
+    font-size: 46px;
+    letter-spacing: -2px;
+    line-height: 1.1;
+  }
+  .logo-text{
+    display: flex;
+    align-items: center;
+    padding: 0.8rem;
+  }
+  
+  .nav-logo {
+  height: 25px;
+  mix-blend-mode: lighten;
+  color: #fff;
+}
+
+  /* nav-right z-index — hamburger hamesha upar */
+  .nav-right {
+    position: relative;
+    z-index: 1003;
+  }
+
+  .hamburger-btn {
+    z-index: 1003;
+  }
+
+}
+
+/* ==================================================
+   481px - 768px
+================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .hamburger-btn {
+    padding: 16px 24px;
+    border-bottom-left-radius: 20px;
+  }
+
+  .hamburger-icon {
+    font-size: 26px;
+  }
+
+  .menu-links {
+    padding: 100px 28px 40px;
+  }
+
+  .menu-links a {
+    font-size: 54px;
+    letter-spacing: -2px;
+  }
+}
+
+/* ==================================================
+   376px - 480px
+================================================== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .hamburger-btn {
+    padding: 10px 2.4rem;
+    border-bottom-left-radius: 2rem;
+  }
+
+  .hamburger-icon {
+    font-size: 1.6rem;
+  }
+
+  .menu-links {
+    padding: 90px 24px 40px;
+  }
+
+  .menu-links a {
+    font-size: 46px;
+    letter-spacing: -2px;
+  }
+}
+
+/* ==================================================
+   max 375px
+================================================== */
+@media (max-width: 375px) {
+  .hamburger-btn {
+    padding: 12px 14px;
+    border-bottom-left-radius: 16px;
+  }
+
+  .hamburger-icon {
+    font-size: 20px;
+  }
+
+  .menu-links {
+    padding: 80px 20px 36px;
+  }
+
+  .menu-links a {
+    font-size: 38px;
+    letter-spacing: -1.8px;
+  }
+}
+
+/* ==================================================
+   MENU OVERLAY RESPONSIVE
+================================================== */
+
+/* Large phones / tablets portrait */
+@media (max-width: 768px) {
+  .menu-container {
+    z-index: 1000;
+  }
+
+  /* Poori screen yellow — koi diagonal nahi */
+  .menu-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    margin: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #e0ff98;
+    clip-path: none !important;  /* diagonal animation hatao mobile pe */
+    transform: none !important;
+    rotate: none !important;
+  }
+
+  .menu-content {
+    justify-content: flex-start;
+    align-items: flex-end;
+    z-index: 1001;
+  }
+
+  .menu-links {
+    width: 100%;
+    padding: 100px 24px 40px;
+    align-items: flex-start;
+  }
+
+  .menu-links a {
+    text-align: left;
+    font-size: 56px;
+    letter-spacing: -2px;
+    line-height: 1.5;
+  }
+    .nav-right {
+    position: relative;
+    z-index: 1100;
+  }
+
+  .hamburger-btn {
+    z-index: 1100;
+  }
+}

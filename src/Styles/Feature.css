@@ -1,0 +1,604 @@
+
+
+.random {
+  background-color: black;
+  display: flex;
+  font-size: 100px;
+  font-weight: bold;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  color: #fff;
+}
+
+.stack-wrapper {
+  position: relative;
+  background-color: black;
+    perspective: 1200px;
+
+}
+
+.parallex-wrapper {
+  position: relative;
+  height: 300vh;
+}
+.parallex-last-wrapper {
+  position: sticky;
+  top: 0%;
+  z-index: 5;
+  height: 100vh;
+}
+
+.parallex-div {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.parallex {
+  position: relative;
+  height: 100vh;
+transform-origin: 50% 100%;
+will-change: transform;
+  transform-style: preserve-3d;
+
+
+}
+
+.overlap-section {
+  margin-top: -100vh;
+}
+
+.section-1 {
+  z-index: 1;
+}
+
+.section-2 {
+  z-index: 2;
+}
+
+.section-3 {
+  z-index: 3;
+}
+.section-4 {
+  z-index: 4;
+}
+
+
+
+
+/* LEFT SIDE */
+
+
+.card-color {
+  height: 100vh;
+  padding: 80px 80px;
+  display: grid;
+  grid-template-columns: 65% 35%;
+  grid-template-rows: auto 1fr;
+  gap: 30px;
+  box-sizing: border-box;
+  position: sticky;
+  overflow: hidden;
+  border-radius: 30px 30px 0 0;
+}
+
+/* heading aur content — left column mein stack */
+.card-color-heading {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: 160px;
+  font-weight: 500;
+  letter-spacing: -5px;
+  line-height: 0.8;
+}
+.card-color-content {
+  grid-column: 1;
+  grid-row: 2;
+}
+
+
+/* .card-color-heading {
+  font-size: 160px;
+  font-weight: 500;
+  letter-spacing: -5px;
+  line-height: 0.8;
+  
+} */
+
+.card-color-left{
+  display: flex;
+  gap: 280px;
+  margin-top: 200px;
+}
+
+.card-color-number {
+  font-size: 160px;
+  font-weight: 500;
+  line-height: 0.7;
+
+}
+
+.card-color-text{
+display:flex ;
+flex-direction: column;
+gap: 40px;
+}
+.card-color-text h2 {
+  font-size: 48px;
+  width: 400px;
+letter-spacing: -2px;
+  font-weight: 300;
+  line-height: 1.1;
+  font-family: 'arizona mix';
+
+}
+
+.card-color-text p {
+  font-size: 24px;
+  font-family: "Sohne-light";
+  line-height: 1.3;
+    width: 500px;
+}
+
+.explore-btn {
+  display: inline-flex;
+  align-items: center;
+justify-content: flex-start;
+  gap: 30px;
+  border: none;
+  cursor: pointer;
+  width: 30%;   /* 🔥 important */
+  font-size: 38px;
+  font-weight: 500;
+  letter-spacing: -1px;
+ 
+    background-color: inherit;  /* 🔥 section ka color inherit karega */
+}
+
+.arrow-box:hover {
+  transform: translateX(6px);
+  transition: transform 0.3s ease;
+}
+
+.btn-text {
+  font-size: 48px;
+  font-family: Outfit;
+  font-weight: 400;
+  letter-spacing: -3px;
+  flex: 1;
+  text-align: left;
+  white-space: nowrap;        /* agar ek line chahiye */
+  /* overflow: hidden; */
+  text-overflow: ellipsis;    /* long text pe ... */
+}
+
+.arrow-box {
+  background-color: #ffffff;
+  padding: 15px 22px;
+  border-radius: 8px;
+  font-size: 28px;
+  flex-shrink: 0;   /* 🔥 arrow kabhi squeeze nahi hoga */
+ transition: transform 0.3s ease;
+}
+
+
+/* RIGHT SIDE */
+
+.card-image {
+ 
+  border-radius: 24px;
+  width: 100%;
+
+}
+/* image — right column mein, dono rows span kare */
+.card-color-right {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+
+.card-color-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card-color-bottom p {
+  font-size: 15px;
+  line-height: 1.4;
+  font-family: "Sohne-light";
+}
+
+
+
+/* 
+============================================
+Responsive
+============================================ */
+/* =====================
+   481px - 768px
+===================== */
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .parallex-wrapper {
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .parallex-last-wrapper {
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .parallex-div {
+    height: auto !important;
+    position: relative !important;
+    top: unset !important;
+  }
+
+  .parallex {
+    height: auto !important;
+    position: relative !important;
+    transform: none !important;
+  }
+
+  .overlap-section {
+    margin-top: 0 !important;
+  }
+
+  .card-color {
+    display: flex;
+    flex-direction: column;
+    height: 105vh;
+    min-height: unset;
+    padding: 60px 26px 60px;
+    overflow: hidden;
+    gap: 20px;
+    border-radius: 0;
+  }
+
+  .card-color-heading {
+    order: 1;
+    font-size: 80px;
+    letter-spacing: -3px;
+    line-height: 0.9;
+    margin-top: 20px;
+  }
+
+  .card-color-content {
+    order: 2;
+    margin-top: 20px;
+  }
+
+  .card-color-left {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+    margin-top: 0;
+  }
+
+  .card-color-number {
+    font-size: 48px;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 10px;
+  }
+
+  .card-color-text {
+    gap: 16px;
+  }
+
+  .card-color-text h2 {
+    font-size: 32px;
+    width: 100%;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+    margin-top: 12px;
+  }
+
+  .card-color-right {
+    order: 3;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .card-image {
+    width: 75%;
+    height: auto;
+    border-radius: 16px;
+    margin-top: 10px;
+    padding-right: 10px;
+  }
+
+  .card-color-bottom {
+    order: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .card-color-bottom p {
+    font-size: 16px;
+    line-height: 1.4;
+    font-family: "Sohne-light";
+    width: 100%;
+    margin: 20px 0px;
+    padding: 5px;
+  }
+
+  .explore-btn {
+    width: 100%;
+    gap: 16px;
+    justify-content: space-between;
+    background-color: inherit;
+  }
+
+  .btn-text {
+    font-size: 24px;
+    letter-spacing: -1px;
+  }
+
+  .arrow-box {
+    padding: 12px 18px;
+    font-size: 20px;
+    margin-right: 10px;
+  }
+}
+
+/* =====================
+   376px - 480px — same rakho
+===================== */
+@media (min-width: 376px) and (max-width: 480px) {
+
+.parallex-wrapper {
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .parallex-last-wrapper {
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .parallex-div {
+    height: auto !important;
+    position: relative !important;
+    top: unset !important;
+  }
+
+  .parallex {
+    height: auto !important;
+    position: relative !important;
+    transform: none !important;
+  }
+
+  .overlap-section {
+    margin-top: 0 !important;
+  }
+
+  .card-color {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    min-height: unset;
+    padding: 44px 18px 44px;
+    overflow: hidden;
+    gap: 16px;
+    border-radius: 0;
+  }
+
+  .card-color-heading {
+    order: 1;
+    font-size: 52px;
+    letter-spacing: -2.5px;
+    line-height: 0.9;
+    margin-top: 10px;
+  }
+
+  .card-color-content {
+    order: 2;
+  }
+
+  .card-color-left {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 14px;
+    margin-top: 3rem;
+  }
+
+  .card-color-number {
+    font-size: 38px;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 5px;
+  }
+
+  .card-color-text h2 {
+    font-size: 22px;
+    width: 100%;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    margin-top: 10px;
+  }
+
+  .card-color-right {
+    order: 3;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .card-image {
+    width: 85%;
+    height: auto;
+    border-radius: 14px;
+    margin-top: 10px;
+    padding-right: 10px;
+  }
+
+  .card-color-bottom {
+    order: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card-color-bottom p {
+    font-size: 15px;
+    line-height: 1.4;
+    font-family: "Sohne-light";
+    width: 100%;
+    margin: 30px 0px;
+    padding: 5px;
+  }
+
+  .explore-btn {
+    width: 100%;
+    gap: 12px;
+    justify-content: space-between;
+    background-color: inherit;
+    margin-top: 20px;
+  }
+
+  .btn-text {
+    font-size: 22px;
+    letter-spacing: -0.8px;
+  }
+
+  .arrow-box {
+    padding: 10px 14px;
+    font-size: 18px;
+    margin-right: 10px;
+  }
+}
+
+/* =====================
+   max-width: 375px
+===================== */
+@media (max-width: 375px) {
+
+  .parallex-wrapper {
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .parallex-last-wrapper {
+    height: auto !important;
+    position: relative !important;
+  }
+
+  .parallex-div {
+    height: auto !important;
+    position: relative !important;
+    top: unset !important;
+  }
+
+  .parallex {
+    height: auto !important;
+    position: relative !important;
+    transform: none !important;
+  }
+
+  .overlap-section {
+    margin-top: 0 !important;
+  }
+
+  .card-color {
+    display: flex;
+    flex-direction: column;
+    height: 105vh;
+    min-height: unset;
+    padding: 44px 18px 44px;
+    overflow: hidden;
+    gap: 16px;
+    border-radius: 0;
+  }
+
+  .card-color-heading {
+    order: 1;
+    font-size: 52px;
+    letter-spacing: -2.5px;
+    line-height: 0.9;
+    margin-top: 10px;
+  }
+
+  .card-color-content {
+    order: 2;
+  }
+
+  .card-color-left {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 0;
+  }
+
+  .card-color-number {
+    font-size: 38px;
+    line-height: 1;
+    flex-shrink: 0;
+    margin-top: 10px;
+  }
+
+  .card-color-text h2 {
+    font-size: 22px;
+    width: 100%;
+    letter-spacing: -1px;
+    line-height: 1.1;
+    margin-top: 10px;
+  }
+
+  .card-color-right {
+    order: 3;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .card-image {
+    width: 85%;
+    height: auto;
+    border-radius: 14px;
+    margin-top: 10px;
+    padding-right: 10px;
+  }
+
+  .card-color-bottom {
+    order: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card-color-bottom p {
+    font-size: 13px;
+    line-height: 1.4;
+    font-family: "Sohne-light";
+    width: 100%;
+    margin: 20px 0px;
+    padding: 5px;
+  }
+
+  .explore-btn {
+    width: 100%;
+    gap: 12px;
+    justify-content: space-between;
+    background-color: inherit;
+  }
+
+  .btn-text {
+    font-size: 18px;
+    letter-spacing: -0.8px;
+  }
+
+  .arrow-box {
+    padding: 10px 14px;
+    font-size: 16px;
+    margin-right: 10px;
+  }
+}

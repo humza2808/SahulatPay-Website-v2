@@ -1,0 +1,1171 @@
+/* 
+==============================================
+First component
+============================================== */
+
+.hero-wrapper {
+  /* background-color: #e6e2d3; */
+    background-color: #f5f3f0; 
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-wrapper-content {
+  position: relative;
+  padding-top: 420px;
+  height: 100vh;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("../Assets/home-bg-img.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  z-index: 0;
+}
+
+.cpm-1 {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 60px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 28px;
+  font-family: "Sohne-light";
+  line-height: 1.1;
+  letter-spacing: -1px;
+  margin: 0;
+}
+
+.hero-subtitle {
+  width: 350px;
+}
+
+.Header-mbl-img {
+  position: absolute;
+  right: 100px;
+  z-index: 1;
+}
+
+.hero-brand-name h1 {
+  font-size: 280px;
+  font-family: 'Sohne-extraBold';
+  /* letter-spacing: -4px; */
+  line-height: 1;
+  mix-blend-mode: soft-light;   /* soft-light se zyada visible hoga */
+  text-align: center;
+  padding-top: 120px;
+  opacity: 50%;
+  
+}
+
+/* Brand text */
+.hero-brand-name {
+  width: 100%;
+  z-index: 1;  /* background ke upar, content ke neeche */
+}
+
+
+.hero-zoom-stack {
+  position: relative;
+  height: 220vh;
+  background: #E6E2D3;
+}
+
+.hero-back-layer {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 1;
+}
+
+.hero-front-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+
+
+/* 
+==============================================
+Second and Third stack
+============================================== */
+
+.feature-stack {
+  position: relative;
+  height: 200vh;
+}
+
+/* 
+==============================================
+Second component
+============================================== */
+
+.section2 {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: -100vh;
+  z-index: 2;
+  overflow: hidden;
+  background: #e0ff98;
+}
+
+/* .section2-title {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  z-index: 3;
+  font-size: 150px;
+  line-height: 1;
+  letter-spacing: -5px;
+  font-weight: 500;
+  width: 90%;
+  text-align: center;
+  color: transparent;
+  mix-blend-mode: multiply;
+  background-image: url("../Assets/SP-Logo-img.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: contrast(1.4) brightness(1.4);
+} */
+/* .section2::before {
+  display: none;
+} */
+
+.section2-title {
+  margin: 0;
+  padding: 0;
+  position: relative;
+  z-index: 1;
+  font-size: 150px;
+  line-height: 1;
+  letter-spacing: -5px;
+  font-weight: 500;
+  width: 90%;
+  text-align: center;
+  color: transparent;
+  mix-blend-mode: isolate;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  -webkit-background-clip: text;
+  background-clip: text;
+  filter: contrast(0.8) brightness(0.8);
+}
+
+
+
+
+/* 
+==============================================
+Third component
+============================================== */
+
+.section3 {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  background-color: #000;
+  z-index: 1; 
+}
+
+.section-3-top {
+  padding-top: 380px;
+  /* z-index: 1; */
+}
+
+.section3-content {
+  display: grid;
+  grid-template-columns: 30fr 60fr 10fr;
+  color: #fff;
+  padding: 40px 40px;
+  position: relative;
+  z-index: 2;
+}
+
+.section3-content h1 {
+  font-size: 80px;
+  line-height: 1.1;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.section3-content h2 {
+  font-size: 40px;
+  font-weight: 300;
+  font-family: "arizona mix";
+  margin: 0;
+  width: 120px;
+}
+
+.scroll-btn {
+  background: transparent;
+  border: none;
+  /* border-radius: 10px; */
+  font-size: 54px;
+  cursor: pointer;
+  color: #e0ff98;
+  padding-left: 20px;
+}
+
+.section3-bottom {
+  width: 100%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: flex-end;
+  padding: 40px 0px;
+  z-index: 2;
+  position: relative;
+}
+
+.view-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 1.1rem 2.5rem;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  cursor: pointer;
+  height: fit-content;
+}
+
+.nav-controls {
+  display: flex;
+  gap: 120px;
+  font-size: 40px;
+  font-family: "arizona mix";
+  color: #fff;
+}
+
+.bottom-text {
+  width: 400px;
+  font-size: 20px;
+  font-family: "Sohne-light";
+  line-height: 1.2;
+  color: #fff;
+}
+
+.motion-mask {
+  overflow: hidden;
+}
+
+/* Desktop pe bottom-controls-row ka koi asar nahi */
+.bottom-controls-row {
+  display: contents;  /* desktop layout maintain rahega */
+}
+
+
+
+
+
+/* 
+==============================================
+Zoom Hero
+============================================== */
+
+.hero-zoom-stack {
+  position: relative;
+  height: 220vh;
+  background: #e6e2d3;
+}
+
+.hero-back-layer {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  z-index: 1;
+}
+
+.hero-front-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.zoom-hero-wrapper {
+  position: relative;
+  height: 220vh;
+  width: 100%;
+}
+
+.zoom-hero-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.zoom-hero-card {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  border-radius: 40px;
+  box-shadow: 0 30px 100px rgba(0, 0, 0, 0.22);
+  will-change: transform, border-radius;
+  position: sticky;
+}
+
+.zoom-hero-card video,
+.zoom-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: inherit;
+}
+
+.zoom-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border-radius: inherit;
+}
+
+.vimeo-video {
+  position: relative;
+  overflow: hidden;
+  background: #000;
+}
+
+/* .vimeo-video iframe {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 177.78vh;
+  height: 100vh;
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%);
+  border: 0;
+} */
+.vimeo-video iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+
+/* 
+====================================================
+RESPONSIVE VERSION
+Same file ke andar component-wise media queries
+Framer Motion JSX se 768px par OFF ho raha hai.
+Yahan sirf responsive layout control hai.
+====================================================
+*/
+
+/* ==================================================
+   GLOBAL RESPONSIVE
+================================================== */
+
+/* Large phones / tablets portrait */
+@media (min-width: 481px) and (max-width: 768px) {
+  body,
+  html {
+    overflow-x: hidden;
+  }
+}
+
+/* Normal phones */
+@media (min-width: 376px) and (max-width: 480px) {
+  body,
+  html {
+    overflow-x: hidden;
+  }
+}
+
+/* Small phones */
+@media (max-width: 375px) {
+  body,
+  html {
+    overflow-x: hidden;
+  }
+}
+
+
+/* ==================================================
+   HERO / FIRST COMPONENT RESPONSIVE
+================================================== */
+
+/* Large phones / tablets portrait */
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero-wrapper {
+    min-height: 100vh;
+    height: auto;
+  }
+
+  .hero-wrapper-content {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .hero-bg {
+    background-position: center;
+  }
+
+  .cpm-1 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 180px;
+    padding: 0 32px;
+  }
+
+  .title {
+    font-size: 32px;
+    letter-spacing: -1.8px;
+  }
+
+  .subtitle {
+    font-size: 24px;
+    letter-spacing: -0.8px;
+  }
+
+  .hero-subtitle {
+    width: 100%;
+  }
+
+  .hero-brand-name h1 {
+    font-size: 96px;
+    padding-top: 80px;
+    padding-bottom: 40px;
+    letter-spacing: -3px;
+    /* mix-blend-mode: soft-light; */
+  }
+}
+
+/* Normal phones */
+@media (min-width: 376px) and (max-width: 480px) {
+  .hero-wrapper {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .hero-wrapper-content {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .hero-bg {
+    background-position: center;
+  }
+
+  .cpm-1 {
+    flex-direction: column;
+    /* align-items: flex-start; */
+    gap: 300px;
+    padding: 0 22px;
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 34px;
+    line-height: 0.98;
+    letter-spacing: -1.4px;
+  }
+
+  .subtitle {
+    font-size: 21px;
+    line-height: 1.1;
+    letter-spacing: -0.7px;
+  }
+
+  .hero-subtitle {
+    width: 100%;
+  }
+
+  
+  .hero-brand-name h1 {
+    font-size: 60px;
+    padding-top: 80px;
+    padding-bottom: 15px;
+    letter-spacing: -2.5px;
+    mix-blend-mode: soft-light;   /* soft-light se zyada visible hoga */
+  text-align: center;
+  /* opacity: 50%; */
+color: #c5c2fac7;
+}
+}
+
+/* Small phones */
+@media (max-width: 375px) {
+  .hero-wrapper {
+    height: auto;
+    height: 100vh;
+  }
+
+  .hero-wrapper-content {
+    height: auto;
+    min-height: 100vh;
+    padding-top: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .hero-bg {
+    background-position: center;
+  }
+
+  .cpm-1 {
+    display: flex;
+    flex-direction: column;
+    gap: 200px;
+    text-align: center;
+  }
+
+  .title {
+    font-size: 26px;
+    width: 100vw;
+    line-height: 0.98;
+    letter-spacing: -1.2px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+    line-height: 1.1;
+    letter-spacing: -0.6px;
+  }
+
+  .hero-subtitle {
+    width: 100%;
+  }
+
+  .hero-brand-name h1 {
+    font-size: 56px;
+    padding-top: 60px;
+    padding-bottom: 34px;
+    letter-spacing: -2px;
+  }
+}
+/* ==================================================
+   HERO ZOOM STACK RESPONSIVE
+   ZoomHeroIntro mobile par bhi FirstComponent ke upar overlay rahega
+================================================== */
+
+/* Large phones / tablets portrait */
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero-zoom-stack {
+    position: relative;
+    height: 100vh;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #e6e2d3;
+  }
+
+  .hero-back-layer {
+    position: relative;
+    height: 100vh;
+    z-index: 1;
+  }
+
+  .hero-front-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .zoom-layer {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* Normal phones */
+@media (min-width: 376px) and (max-width: 480px) {
+  .hero-zoom-stack {
+    position: relative;
+    height: 100vh;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #e6e2d3;
+  }
+
+  .hero-back-layer {
+    position: relative;
+    height: 100vh;
+    z-index: 1;
+  }
+
+  .hero-front-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .zoom-layer {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* Small phones */
+@media (max-width: 375px) {
+  .hero-zoom-stack {
+    position: relative;
+    height: 100vh;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #e6e2d3;
+  }
+
+  .hero-back-layer {
+    position: relative;
+    height: 100vh;
+    z-index: 1;
+  }
+
+  .hero-front-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .zoom-layer {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+/* ==================================================
+   ZOOM HERO INTRO RESPONSIVE
+   Mobile par zoom animation nahi, lekin overlay position same
+================================================== */
+
+/* ==================================================
+   ZOOM HERO INTRO RESPONSIVE
+   Sirf responsive par video 80% width aur center.
+   Desktop CSS ko touch nahi karega.
+================================================== */
+
+/* Large phones / tablets portrait */
+@media (min-width: 481px) and (max-width: 768px) {
+  .zoom-hero-wrapper {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    padding: 0;
+    background: transparent;
+  }
+
+  .zoom-hero-sticky {
+    position: absolute;
+    inset: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .zoom-hero-card {
+    position: relative;
+    width: 90vw !important;
+    max-width: 90vw;
+    height: 26vh !important;
+    border-radius: 18px !important;
+    overflow: hidden;
+    margin: 0 auto;
+  }
+}
+
+/* Normal phones */
+@media (min-width: 376px) and (max-width: 480px) {
+  .zoom-hero-wrapper {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    padding: 0;
+    background: transparent;
+  }
+
+  .zoom-hero-sticky {
+    position: absolute;
+    inset: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .zoom-hero-card {
+    position: relative;
+    width: 90vw !important;
+    max-width: 90vw;
+    height: 26vh !important;
+    border-radius: 14px !important;
+    overflow: hidden;
+    margin: 0 auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* Small phones */
+@media (max-width: 375px) {
+  .zoom-hero-wrapper {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    padding: 0;
+    background: transparent;
+  }
+
+  .zoom-hero-sticky {
+    position: absolute;
+    inset: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .zoom-hero-card {
+    position: relative;
+    width: 80vw !important;
+    max-width: 80vw;
+    height: 22vh !important;
+    border-radius: 12px !important;
+    overflow: hidden;
+    margin: 0 auto;
+    /* box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18); */
+  }
+}
+/* ==================================================
+   FEATURE STACK RESPONSIVE
+================================================== */
+
+/* Large phones / tablets portrait */
+@media (min-width: 481px) and (max-width: 768px) {
+  .feature-stack {
+    height: auto;
+  }
+}
+
+/* Normal phones */
+@media (min-width: 376px) and (max-width: 480px) {
+  .feature-stack {
+    height: auto;
+  }
+}
+
+/* Small phones */
+@media (max-width: 375px) {
+  .feature-stack {
+    height: auto;
+  }
+}
+
+/* ==================================================
+   SECOND COMPONENT RESPONSIVE
+================================================== */
+
+/* Large phones / tablets portrait */
+@media (min-width: 481px) and (max-width: 768px) {
+  .section2 {
+    height: 100vh;
+    /* min-height: 80vh; */
+    margin-bottom: 0;
+    padding: 90px 28px;
+  }
+
+  .section2-title {
+    width: 100%;
+    font-size: 72px;
+    line-height: 1.1;
+    letter-spacing: -3px;
+    /* background-attachment: scroll; */
+   color:  #1a1919;
+  }
+}
+
+/* Normal phones */
+@media (min-width: 376px) and (max-width: 480px) {
+  .section2 {
+    height: 100vh;
+    /* min-height: 75vh; */
+    margin-bottom: 0;
+    padding: 60px 30px;
+  }
+
+  .section2-title {
+    width: 100%;
+    font-size: 50px;
+    line-height: 1.1;
+    letter-spacing: -2.4px;
+    /* background-attachment: scroll; */
+    color: #1a1919
+  }
+}
+
+/* Small phones */
+@media (max-width: 375px) {
+  .section2 {
+    height: 100vh;
+    /* min-height: 70vh; */
+    margin-bottom: 0;
+    padding: 20px 10px;
+  }
+
+  .section2-title {
+    width: 100%;
+    font-size: 55px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    /* background-attachment: scroll; */
+    color: #1a1919;
+
+  }
+}
+
+/* ==================================================
+   THIRD COMPONENT RESPONSIVE
+================================================== */
+
+/* Normal phones */
+@media (min-width: 376px) and (max-width: 480px) {
+  .section3 {
+    position: sticky;
+    /* height: auto; */
+    height: 100vh;
+    padding: 0px 0 0px;
+    width: 100%;
+  }
+
+  .section-3-top {
+    display: flex;
+    flex-direction: column;
+    padding-top: 160px;
+    width: 100%;
+  }
+
+  .ProgressBar {
+    order: 3; /* h1 ke baad */
+  }
+
+  .section3-content {
+    order: 2;
+  }
+
+  .section3-content {
+    grid-template-columns: 1fr;
+    /* gap: 28px; */
+    padding: 60px 22px;
+  }
+
+  .section3-content h2 {
+    font-size: 30px;
+    width:100%;
+    padding: 0px 0px
+  }
+
+  .section3-content h1 {
+    /* height: 100px; */
+    font-size: 40px;
+    line-height: 1.1;
+    letter-spacing: -1.8px;
+    padding: 10px 0px;
+
+  }
+
+  .view-btn {
+padding: 0.75rem 1.6rem;
+font-size: 0.85rem;
+border-radius: 8px;
+  }
+
+  /* .bottom-text {
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.25;
+  } */
+
+  .motion-mask {
+    overflow: visible;
+  }
+
+  .section3-bottom {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 20px;
+    padding: 40px 28px;
+    align-items: center;
+  }
+
+  /* bottom-text pehle aaye — full width */
+  .section3-bottom .motion-mask:nth-child(3) {
+    order: 1;
+    width: 100%;
+  }
+
+  /* view-btn aur nav-controls dono neeche, side by side */
+  .section3-bottom .motion-mask:nth-child(1) {
+    order: 2;
+    flex: 0 0 auto;
+  }
+
+  .section3-bottom .motion-mask:nth-child(2) {
+    order: 2;
+    flex: 0 0 auto;
+    margin-left: auto; /* nav-controls right pe push karo */
+  }
+
+  .bottom-text {
+    width: 100%;
+    font-size: 20px;
+    line-height: 1.35;
+  }
+
+  .nav-controls {
+    gap: 16px;
+    font-size: 22px;
+    
+  }
+}
+
+/* Large phones / tablets portrait */
+@media (min-width: 481px) and (max-width: 768px) {
+  .section3 {
+    position: sticky;
+    height: 100vh;
+    padding: 0px 0 0px;
+    width: 100%;
+  }
+
+  .section-3-top {
+    display: flex;
+    flex-direction: column;
+    padding-top: 120px;
+    width: 100%;
+  }
+
+  .ProgressBar {
+    order: 3;
+  }
+
+  .section3-content {
+    order: 2;
+    grid-template-columns: 1fr;
+    padding: 60px 36px;
+  }
+
+  .section3-content h2 {
+    font-size: 34px;
+    width: 100%;
+    padding: 0px 0px;
+  }
+
+  .section3-content h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    padding: 10px 0px;
+  }
+
+  .scroll-btn {
+    display: none;
+  }
+
+  .section3-bottom {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+    padding: 50px 36px;
+  }
+
+  .section3-bottom .motion-mask:nth-child(3) {
+    order: 1;
+    width: 100%;
+  }
+
+  .section3-bottom .motion-mask:nth-child(1) {
+    order: 2;
+    flex: 0 0 auto;
+  }
+
+  .section3-bottom .motion-mask:nth-child(2) {
+    order: 2;
+    flex: 0 0 auto;
+    margin-left: auto;
+  }
+
+  .view-btn {
+padding: 0.9rem 2rem;
+font-size: 0.9rem;
+border-radius: 8px;
+  }
+
+  .nav-controls {
+    gap: 20px;
+    font-size: 26px;
+  }
+
+  .bottom-text {
+    width: 100%;
+    font-size: 22px;
+    line-height: 1.35;
+  }
+
+  .motion-mask {
+    overflow: visible;
+  }
+}
+
+/* Small phones */
+@media (max-width: 375px) {
+  .section3 {
+    position: sticky;
+    height: 100vh;
+    padding: 0px 0 0px;
+    width: 100%;
+  }
+
+  .section-3-top {
+    display: flex;
+    flex-direction: column;
+    padding-top: 120px;
+    width: 100%;
+  }
+
+  .ProgressBar {
+    order: 3;
+  }
+
+  .section3-content {
+    order: 2;
+    grid-template-columns: 1fr;
+    padding: 50px 18px;
+  }
+
+  .section3-content h2 {
+    font-size: 24px;
+    width: 100%;
+    padding: 0px 0px;
+  }
+
+  .section3-content h1 {
+    font-size: 36px;
+    line-height: 1.2;
+    letter-spacing: -1.6px;
+    padding: 10px 0px;
+  }
+
+  .scroll-btn {
+    display: none;
+  }
+
+  .section3-bottom {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    padding: 60px 18px;
+  }
+
+  .section3-bottom .motion-mask:nth-child(3) {
+    order: 1;
+    width: 100%;
+  }
+
+  .section3-bottom .motion-mask:nth-child(1) {
+    order: 2;
+    flex: 0 0 auto;
+  }
+
+  .section3-bottom .motion-mask:nth-child(2) {
+    order: 2;
+    flex: 0 0 auto;
+    margin-left: auto;
+  }
+
+  .view-btn {
+padding: 0.65rem 1.3rem;
+font-size: 0.8rem;
+border-radius: 6px;
+  }
+
+  .nav-controls {
+    gap: 14px;
+    font-size: 20px;
+  }
+
+  .bottom-text {
+    width: 100%;
+    font-size: 18px;
+    line-height: 1.35;
+  }
+
+  .motion-mask {
+    overflow: visible;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+

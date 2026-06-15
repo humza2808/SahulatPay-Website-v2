@@ -1,0 +1,56 @@
+body {
+  margin: 0%;
+  font-family: 'Sohne-regular' ,'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  box-sizing: border-box;
+  padding: 0%;
+  text-align: left;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@font-face {
+  font-family: 'arizona mix';
+  src: url('../src/Assets/fonts/ABC\ Arizona\ Mix\ Variable\ Unlicensed\ Trial\ \(2\).ttf');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Sohne-bold';
+  src: url('../src/Assets/fonts/Sohne-Bold.ttf');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Sohne-light';
+  src: url('../src/Assets/fonts/Sohne-Light.ttf');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Sohne-regular';
+  src: url('../src/Assets/fonts/Sohne-Light.ttf');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Sohne-extraBold';
+  src: url('../src/Assets/fonts/Sohne-heavy.ttf');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}

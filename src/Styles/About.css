@@ -1,0 +1,1186 @@
+/* 
+=================================
+First COmpomnent Desktop Version
+================================= */
+
+
+.AboutUs-Page{
+  overflow: hidden;
+  margin: 0%;
+  padding: 0%;
+}
+
+
+.abous-us-home {
+  position: absolute;
+  inset: 0;
+  background-image: url("../Assets/abous-us-home.png");
+  background-size: cover;
+  background-position: 80% 0%;
+  background-repeat: no-repeat;
+  z-index: 0;
+  transform-origin: bottom center ; /* YE ADD KARO */
+}
+
+.AboutUs-wrapper {
+  background-color: #f5f3f0; 
+  height: 100vh;
+  width: 100%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: space-between; */
+  overflow: hidden;
+  background-position: 80% 0%
+}
+
+/* Top Section */
+.AboutUS-Home-top {
+  text-align: left;
+  padding: 260px 60px 150px 60px;
+  display: flex;
+  gap: 100px;
+}
+
+.AboutUS-Home-top h4 {
+  font-size: 1.2rem;
+  margin: 0 0 10px 0;
+}
+
+.AboutUS-Home-top h1 {
+  font-size: 48px;
+  /* font-weight: 600; */
+  color: #1E1E1E;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 0%;
+}
+
+/* Bottom Section */
+.AboutUS-Home-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 180px;
+}
+
+.AboutUS-Home-bottom h1 {
+  font-size: 256px;
+  font-family: Sohne-extraBold;
+  line-height: 1;
+  letter-spacing: -7px;
+  margin: 0;
+  mix-blend-mode: soft-light;
+  opacity: 50%;
+
+  /* transform: translateY(80px); */
+
+}
+
+.Header-mbl-short-img {
+  height: 250px;
+  z-index: 2;
+  /* transform: translateY(-50px); */
+}
+
+/* Left and Right Text */
+.bottom-left {
+  text-align: right;
+}
+
+.bottom-right {
+  text-align: left;
+}
+
+/* 
+=================================
+First COmpomnent Mobile Version
+================================= */
+/* ==================================================
+   481px - 768px
+================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .AboutUs-wrapper {
+    height: 100vh;
+  }
+
+  .abous-us-home {
+    background-position: center top;
+    height: 100vh;
+  }
+
+  .AboutUs-wrapper-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+  }
+
+  .AboutUS-Home-top {
+    flex-direction: column;
+    gap: 20px;
+    padding: 180px 36px 0px 36px;
+  }
+
+  .AboutUS-Home-top h4 {
+    font-size: 15px;
+  }
+
+  .AboutUS-Home-top h1 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+  }
+
+  .AboutUS-Home-bottom {
+    padding-top: 0;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .AboutUS-Home-bottom h1 {
+    font-size: 130px;
+    letter-spacing: -4px;
+  }
+
+  .Header-mbl-short-img {
+    height: 160px;
+  }
+}
+
+/* ==================================================
+   376px - 480px
+================================================== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .AboutUs-wrapper {
+    height: 100vh;
+  }
+
+  .abous-us-home {
+  position: absolute;
+  inset: 0;
+  background-image: url("../Assets/abous-us-home.png");
+  background-size: cover;
+  background-position: 72% 0%;
+  background-repeat: no-repeat;
+  z-index: 0;
+  transform-origin: bottom left ; /* YE ADD KARO */
+  }
+
+  .AboutUs-wrapper-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+  }
+
+  .AboutUS-Home-top {
+    flex-direction: column;
+    gap: 16px;
+    padding: 240px 24px 0px 24px;
+  }
+
+  .AboutUS-Home-top h4 {
+    font-size: 16px;
+    z-index: 1;
+  }
+
+  .AboutUS-Home-top h1 {
+    font-size: 32px;
+    letter-spacing: -1.2px;
+    line-height: 1.1;
+    z-index: 1;
+  }
+
+  .AboutUS-Home-bottom {
+    padding: 1rem 0rem;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .AboutUS-Home-bottom h1 {
+    font-size: 60px;
+    letter-spacing: -0.2rem;
+  }
+
+  .Header-mbl-short-img {
+    display: none;
+  }
+}
+
+/* ==================================================
+   max 375px
+================================================== */
+@media (max-width: 375px) {
+  .AboutUs-wrapper {
+    height: 100vh;
+  }
+
+  .abous-us-home {
+    background-position: 72% 0%;
+  background-repeat: no-repeat;
+  z-index: 0;
+  transform-origin: bottom left ; /* YE ADD KARO */
+  }
+
+  .AboutUs-wrapper-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
+  }
+
+  .AboutUS-Home-top {
+    flex-direction: column;
+    gap: 14px;
+    padding: 170px 20px 0px 20px;
+    z-index: 1;
+  }
+
+  .AboutUS-Home-top h4 {
+    font-size: 11px;
+  }
+
+  .AboutUS-Home-top h1 {
+    font-size: 24px;
+    letter-spacing: -1px;
+    line-height: 1.1;
+  }
+
+  .AboutUS-Home-bottom {
+    padding-top: 0;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+  .AboutUS-Home-bottom h1 {
+    font-size: 3.6rem;
+    letter-spacing: -2.5px;
+  }
+
+  .Header-mbl-short-img {
+    height: 110px;
+    display: none;
+  }
+}
+
+/* 
+=================================
+Second Compomnent Desktop Version
+================================= */
+
+.what-section {
+  width: 100vw;
+  height: 1608px;
+  background-color: #111;
+  color: #fff;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.header-content {
+  display: flex;
+  gap: 240px;
+  padding:160px 60px; ;
+  
+}
+
+.header-content h1 {
+  font-size: 128px;
+  font-weight: 600;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  /* background-color: #bdbdbd; */
+  margin: 0%;
+}
+
+.header-content p {
+  max-width: 302px;
+  font-size: 20px;
+  line-height: 1.3;
+  color: #bdbdbd;
+}
+
+/* Cards */
+.cards-wrapper {
+  display: flex;
+  gap: 40px;
+  /* justify-content: center; */
+    padding:0px 60px; ;
+ flex-wrap: wrap; /* Cards ko wrap karne ke liye */
+}
+.card-about {
+  width: 31%;
+  height: 661px;
+  background-color: #e9e5e2;
+  border-radius: 40px;
+  padding: 35px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #111;
+
+  /* 🔥 Hover effect add kiya */
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card-about:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.12);
+}
+
+.card-number {
+  font-size: 152px;
+line-height: 0.8;
+  /* animation */
+  transform: translateY(-40px);
+  opacity: 0;
+  animation: slideUp 0.9s ease forwards;
+  animation-delay: 0.3s;
+}
+
+.card-about div {
+  display: flex;
+  justify-content: space-between;
+
+}
+
+.card-text {
+  font-size: 20px;
+  font-weight: 300;
+  line-height: 1.2;
+  max-width: 260px;
+font-family: 'Sohne-light';
+  /* animation */
+  transform: translateY(40px);
+  opacity: 0;
+  animation: slideUp 0.7s ease forwards;
+  animation-delay: 0.4s;
+}
+
+.card-about h3 {
+  font-size: 48px;
+  font-weight: 300;
+  font-family: 'arizona mix';
+letter-spacing: -3px;
+  /* animation */
+  transform: translateY(40px);
+  opacity: 0;
+  animation: slideUp 0.7s ease forwards;
+  animation-delay: 0.6s;
+}
+
+
+.slide-up {
+  transform: translateY(60px);   
+  opacity: 0;
+}
+
+.slide-up.animate {
+  animation: slideUp 0.8s ease-out forwards;
+}
+
+@keyframes slideUp {
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+/* 
+=================================
+Second Compomnent Mobile Version
+================================= */
+
+/* ==================================================
+   481px - 768px
+================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .what-section {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .header-content {
+    /* flex-direction: column; */
+     flex-direction: column-reverse;  /* ✅ media query ke andar */
+    gap: 24px;
+    padding: 100px 36px 60px 36px;
+  }
+
+  .header-content h1 {
+    font-size: 64px;
+    letter-spacing: -1.5px;
+    line-height: 0.95;
+  }
+
+  .header-content p {
+    font-size: 18px;
+    max-width: 100%;
+  }
+
+  .cards-wrapper {
+    flex-direction: column;
+    padding: 0 36px 60px 36px;
+    gap: 24px;
+  }
+
+  .card-about {
+    width: 100%;
+    height: auto;
+    min-height: 300px;
+    padding: 28px;
+    border-radius: 28px;
+  }
+
+  .card-number {
+    font-size: 100px;
+  }
+
+  .card-text {
+    font-size: 16px;
+    max-width: 60%;
+  }
+
+  .card-about h3 {
+    font-size: 36px;
+    letter-spacing: -2px;
+  }
+}
+
+/* ==================================================
+   376px - 480px
+================================================== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .what-section {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .header-content {
+     flex-direction: column-reverse;  /* ✅ media query ke andar */
+    gap: 20px;
+    padding: 80px 18px 50px 18px;
+  }
+
+  .header-content h1 {
+    font-size: 52px;
+    /* letter-spacing: -0.1rem; */
+    line-height: 0.95;
+
+  }
+
+  .header-content p {
+    font-size: 20px;
+    max-width: 100%;
+  }
+
+  .cards-wrapper {
+    flex-direction: column;
+    padding: 0 24px 50px 24px;
+    gap: 20px;
+  }
+
+  .card-about {
+    width: 100%;
+    height: auto;
+    min-height: 260px;
+    padding: 24px;
+    border-radius: 24px;
+  }
+
+  .card-number {
+    font-size: 80px;
+  }
+
+  .card-text {
+    font-size: 14px;
+    max-width: 58%;
+  }
+
+  .card-about h3 {
+    font-size: 30px;
+    letter-spacing: -1.5px;
+  }
+}
+
+/* ==================================================
+   max 375px
+================================================== */
+@media (max-width: 375px) {
+  .what-section {
+    height: auto;
+    min-height: 100vh;
+  }
+
+  .header-content {
+     flex-direction: column-reverse;  /* ✅ media query ke andar */
+    gap: 16px;
+    padding: 70px 20px 40px 20px;
+  }
+
+  .header-content h1 {
+    font-size: 48px;
+    letter-spacing: -1px;
+    line-height: 0.95;
+  }
+
+  .header-content p {
+    font-size: 14px;
+    max-width: 100%;
+  }
+
+  .cards-wrapper {
+    flex-direction: column;
+    padding: 0 20px 40px 20px;
+    gap: 16px;
+  }
+
+  .card-about {
+    width: 100%;
+    height: auto;
+    min-height: 240px;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .card-number {
+    font-size: 64px;
+  }
+
+  .card-text {
+    font-size: 13px;
+    max-width: 55%;
+  }
+
+  .card-about h3 {
+    font-size: 26px;
+    letter-spacing: -1px;
+  }
+}
+
+
+/* =======================================
+Third Component Desktop Version
+====================================== */
+  .people-section {
+    width: 100vw;
+    min-height: 100vh;
+    background-color: #9C93E8;
+    padding: 50px 100px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+  }
+
+
+  .people-header h1 {
+    font-size: 152px;
+    font-weight: 600;
+    line-height: 0.9;
+    color: #111;
+    margin-bottom: 68px;
+  }
+
+  .people-header p {
+    font-size: 24px;
+      color: #222;
+      font-weight: 500;
+    }
+    /* Header */
+  .people-header {
+    text-align: center;
+    margin-bottom: 100px;
+  }
+
+  /* Content Layout */
+  .people-content {
+  display: flex;
+  justify-content: end;
+  gap: 380px;
+  top: 100px;
+  height: fit-content;
+}
+
+.people-image {
+  position: relative;
+  top: 0;
+}
+
+.people-image img {
+  width: 320px;
+  height: 460px;
+  border-radius: 16px;
+}
+
+.people-list {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  top: 120px;
+  padding-bottom: 300px;
+  min-width: 600px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.person-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.35);
+  transition: 0.3s ease;
+}
+
+.person-row.active {
+  color: #000;
+  font-weight: 500;
+}
+
+.person-name {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.person-role {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* =======================================
+Third Component Mobile Version
+====================================== */
+/* ==================================================
+   481px - 768px
+================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .people-section {
+    padding: 60px 36px 50px;
+    min-height: auto;
+  }
+
+  .people-header {
+    text-align: left;
+    margin-bottom: 50px;
+  }
+
+  .people-header h1 {
+    font-size: 64px;
+    line-height: 0.95;
+    margin-bottom: 24px;
+  }
+
+  .people-header p {
+    font-size: 18px;
+  }
+
+  .people-content {
+    flex-direction: column;
+    gap: 0;
+    justify-content: flex-start;
+  }
+
+  .people-list {
+    min-width: unset;
+    width: 100%;
+    gap: 1.4rem;
+    padding-bottom: 40px;
+  }
+
+  .person-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+  }
+
+  .person-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .person-name {
+    font-size: 26px;
+  }
+
+  .person-role {
+    font-size: 14px;
+    color: rgba(0, 0, 0, 0.5);
+  }
+
+  .person-row.active {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .person-row.active .person-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .person-inline-img--active {
+    width: 10rem;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-top: 12px;
+    opacity: 1;
+  }
+}
+
+/* ==================================================
+   376px - 480px
+================================================== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .people-section {
+    padding: 50px 22px 40px;
+    min-height: auto;
+  }
+
+  .people-header {
+    text-align: left;
+    margin-bottom: 40px;
+  }
+
+  .people-header h1 {
+    font-size: 3.6rem;
+    letter-spacing: -0.5px;
+    line-height: 0.9;
+    margin-bottom: 40px;
+  }
+
+  .people-header p {
+    font-size: 18px;
+    color: #494747;
+  }
+
+  .people-content {
+    flex-direction: column;
+    gap: 0;
+    justify-content: flex-start;
+  }
+
+  .people-list {
+    min-width: unset;
+    width: 100%;
+    gap: 1rem;
+    padding-bottom: 36px;
+  }
+
+  .person-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    /* border-bottom: 1px solid rgba(0, 0, 0, 0.1); */
+  }
+
+  .person-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .person-name {
+    font-size: 22px;
+  }
+
+  .person-role {
+    font-size: 13px;
+    color: rgba(0, 0, 0, 0.5);
+  }
+
+  /* Active row ko column bana do taake image neeche aaye */
+  .person-row.active {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Active row pe top row — name+role aur image side by side nahi, upar neeche */
+  .person-row.active .person-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+  } */
+
+
+
+   /* Active row column ban jaaye */
+  .person-row.active {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  /* Full width image neeche */
+  .person-inline-img--active {
+  width: 8rem;
+    height: 180px;  
+    object-fit: cover;
+    border-radius: 14px;
+    margin-top: 12px;
+    opacity: 1;
+    /* animation: fadeIn 0.1s ease; */
+  }
+
+  /* @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  } */
+
+
+}
+
+/* ==================================================
+   max 375px
+================================================== */
+@media (max-width: 375px) {
+  .people-section {
+    padding: 40px 18px 36px;
+    min-height: auto;
+  }
+
+  .people-header {
+    text-align: left;
+    margin-bottom: 32px;
+  }
+
+  .people-header h1 {
+    font-size: 40px;
+    line-height: 0.95;
+    margin-bottom: 16px;
+  }
+
+  .people-header p {
+    font-size: 14px;
+  }
+
+  .people-content {
+    flex-direction: column;
+    gap: 0;
+    justify-content: flex-start;
+  }
+
+  .people-list {
+    min-width: unset;
+    width: 100%;
+    gap: 0.8rem;
+    padding-bottom: 30px;
+  }
+
+  .person-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+  }
+
+  .person-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .person-name {
+    font-size: 18px;
+  }
+
+  .person-role {
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.5);
+  }
+
+  .person-row.active {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .person-row.active .person-info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .person-inline-img--active {
+    width: 6rem;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+    opacity: 1;
+  }
+}
+
+/* ====================================
+Fourth Component Desktop version
+==================================== */
+.join-section {
+  width: 100%;
+ height: 68vh;
+  background-color: #E0FF98; /* light green */
+  display: flex;
+  align-items: center;
+  padding: 0px 40px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.join-container {
+  width: 100%;
+  max-width: 1400px;
+  display: grid;
+  grid-template-columns: 40% 40% 20%;
+  gap: 150px;
+}
+
+.join-image-wrapper{
+  overflow: hidden;   /* boundary ke andar rakhega */
+  border-radius: 24px;
+  object-fit: cover;
+  width: 597px;
+  height: 587px;
+  }
+.job-image{
+  width: 597px;
+  height: 587px;
+  object-fit: cover;
+}
+
+/* .join-image-wrapper img {
+} */
+
+
+/* RIGHT CONTENT */
+.join-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+/* HEADING */
+.join-heading {
+  font-size: 80px;
+  line-height: 1.2;
+  letter-spacing: -4px;
+
+}
+
+/* DESCRIPTION */
+.join-text {
+  max-width: 445px;
+  font-size: 24px;
+  font-family: 'sohne-light';
+  line-height: 1.2;
+  letter-spacing: -1px;
+  font-weight: 400;
+  width: 100%;
+    margin: 0%;
+  padding: 0%;
+}
+
+/* APPLY AREA */
+.join-apply {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  font-size: 48px;
+  font-weight: 500;
+  letter-spacing: -2px;
+  width: 350px;
+  margin-top: auto;   /* 🔥 YE LINE BOTTOM PE LE JATI HAI */
+justify-content: end;
+}
+
+/* ARROW BUTTON */
+.arrow-btn {
+  width: 70px;
+  height: 60px;
+  border-radius: 10px;
+  border: none;
+  font-size: 24px;
+  font-weight: bolder;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.arrow-btn:hover {
+  transform: translateX(5px);
+}
+
+
+
+/* ====================================
+Fourth Component Mobile version
+==================================== */
+
+/* ==================================================
+   481px - 768px
+================================================== */
+@media (min-width: 481px) and (max-width: 768px) {
+  .join-section {
+    height: auto;
+    padding: 40px 36px;
+  }
+
+  .join-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .join-image-wrapper {
+    width: 100%;
+    height: 340px;
+  }
+
+  .job-image {
+    width: 100%;
+    height: 340px;
+  }
+
+  .join-heading {
+    font-size: 48px;
+    letter-spacing: -2px;
+    line-height: 1.1;
+  }
+
+  .join-text {
+    font-size: 20px;
+    letter-spacing: -0.5px;
+    max-width: 100%;
+  }
+
+  .join-apply {
+    font-size: 32px;
+    letter-spacing: -1px;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 24px;
+    padding: 2.5rem 0rem;
+  }
+
+  .arrow-btn {
+    width: 56px;
+    height: 50px;
+    font-size: 20px;
+  }
+}
+
+/* ==================================================
+   376px - 480px
+================================================== */
+@media (min-width: 376px) and (max-width: 480px) {
+  .join-section {
+    height: auto;
+    padding: 30px 30px;
+  }
+
+  .join-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .join-image-wrapper {
+    width: 100%;
+    height: 280px;
+  }
+
+  .job-image {
+    width: 100%;
+    height: 280px;
+  }
+
+  .join-heading {
+    font-size: 38px;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+  }
+
+  .join-text {
+    padding-top: 1rem;
+    font-size: 18px;
+    letter-spacing: -0.1px;
+    max-width: 100%;
+  }
+
+  .join-apply {
+    font-size: 28px;
+    letter-spacing: -1px;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 2rem 0rem;
+  }
+
+  .arrow-btn {
+    width: 50px;
+    height: 44px;
+    font-size: 18px;
+  }
+}
+
+/* ==================================================
+   max 375px
+================================================== */
+@media (max-width: 375px) {
+  .join-section {
+    height: auto;
+    padding: 24px 20px;
+  }
+
+  .join-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .join-image-wrapper {
+    width: 100%;
+    height: 240px;
+  }
+
+  .job-image {
+    width: 100%;
+    height: 240px;
+  }
+
+  .join-heading {
+    font-size: 30px;
+    letter-spacing: -1px;
+    line-height: 1.1;
+  }
+
+  .join-text {
+    padding-top: 1rem;
+    font-size: 14px;
+    letter-spacing: 0px;
+    max-width: 100%;
+  }
+
+  .join-apply {
+    font-size: 24px;
+    letter-spacing: -0.5px;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 16px;
+    padding: 1.5rem 0rem;
+  }
+
+  .arrow-btn {
+    width: 44px;
+    height: 40px;
+    font-size: 16px;
+  }
+}
