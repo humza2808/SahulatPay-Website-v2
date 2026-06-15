@@ -292,7 +292,6 @@ Second Compomnent Desktop Version
   font-weight: 600;
   line-height: 0.9;
   letter-spacing: -2px;
-  /* background-color: #bdbdbd; */
   margin: 0%;
 }
 
@@ -812,7 +811,7 @@ Third Component Mobile Version
     flex-direction: column;
     justify-content: space-between;
     align-items: flex-start;
-  } */
+  } 
 
 
 
