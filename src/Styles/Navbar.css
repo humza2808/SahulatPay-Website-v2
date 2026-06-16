@@ -102,7 +102,7 @@ html {
     /* background: #F5D1F3; */
 
   border: none;
-  border-bottom-left-radius: 25px;
+  border-bottom-left-radius: 1.8rem;
   width: 90px;
   height: 60px;
   cursor: pointer;
@@ -125,7 +125,7 @@ html {
 }
 
 .close-icon {
-  font-size: 18px;
+  font-size: 16px !important;
   font-weight: 400;
 }
 
@@ -202,7 +202,7 @@ html {
     background: #e0ff98;
     border: none;
     border-bottom-left-radius: 25px;
-    padding: 20px 30px;
+    padding: 18px 28px;
     cursor: pointer;
     display: flex;
     align-items: center;
@@ -228,19 +228,19 @@ html {
 
   /* Links left pe */
   .menu-content {
-    justify-content: flex-start;
-    align-items: flex-end;
+    justify-content: center !important;
+    align-items: center !important;
   }
 
   .menu-links {
     width: 100%;
     padding: 100px 24px 40px;
-    align-items: flex-start;
+    align-items: center !important;
   }
 
   .menu-links a {
     text-align: left;
-    font-size: 46px;
+    /* font-size: 46px; */
     letter-spacing: -2px;
     line-height: 1.1;
   }
@@ -251,9 +251,8 @@ html {
   }
   
   .nav-logo {
-  height: 25px;
-  mix-blend-mode: lighten;
-  color: #fff;
+  height: 22px;
+  /* mix-blend-mode:difference; */
 }
 
   /* nav-right z-index — hamburger hamesha upar */
@@ -265,7 +264,10 @@ html {
   .hamburger-btn {
     z-index: 1003;
   }
-
+.close-icon {
+  font-size: 12px !important;
+  font-weight: 400;
+}
 }
 
 /* ==================================================
@@ -273,12 +275,12 @@ html {
 ================================================== */
 @media (min-width: 481px) and (max-width: 768px) {
   .hamburger-btn {
-    padding: 16px 24px;
+    padding: 16px 24px !important;
     border-bottom-left-radius: 20px;
   }
 
   .hamburger-icon {
-    font-size: 26px;
+    font-size: 24px;
   }
 
   .menu-links {
@@ -286,9 +288,17 @@ html {
   }
 
   .menu-links a {
-    font-size: 54px;
+    font-size: 3.6rem !important;
     letter-spacing: -2px;
   }
+    .nav-logo {
+  height: 22px;
+  /* mix-blend-mode:difference; */
+}
+.close-icon {
+  font-size: 16px !important;
+  font-weight: 400;
+}
 }
 
 /* ==================================================
@@ -296,12 +306,15 @@ html {
 ================================================== */
 @media (min-width: 376px) and (max-width: 480px) {
   .hamburger-btn {
-    padding: 10px 2.4rem;
-    border-bottom-left-radius: 2rem;
+    /* padding: 10px 1.5rem; */
+    border-bottom-left-radius: 1.8rem;
+  width: 85px;
+  height: 55px;
   }
 
   .hamburger-icon {
-    font-size: 1.6rem;
+    font-size: 2rem;
+    color: #656668;
   }
 
   .menu-links {
@@ -309,9 +322,17 @@ html {
   }
 
   .menu-links a {
-    font-size: 46px;
+    font-size: 3.4rem !important;
     letter-spacing: -2px;
   }
+  .nav-logo {
+  height: 20px;
+  /* mix-blend-mode:difference; */
+}
+.close-icon {
+  font-size: 12px !important;
+  font-weight: 400;
+}
 }
 
 /* ==================================================
@@ -319,12 +340,13 @@ html {
 ================================================== */
 @media (max-width: 375px) {
   .hamburger-btn {
-    padding: 12px 14px;
-    border-bottom-left-radius: 16px;
+  border-bottom-left-radius: 1.8rem;
+  width: 80px;
+  height: 50px;
   }
 
   .hamburger-icon {
-    font-size: 20px;
+    font-size: 1.5rem;
   }
 
   .menu-links {
@@ -335,6 +357,14 @@ html {
     font-size: 38px;
     letter-spacing: -1.8px;
   }
+  .nav-logo {
+  height: 18px;
+  /* mix-blend-mode:difference; */
+}
+.close-icon {
+  font-size: 12px !important;
+  font-weight: 400;
+}
 }
 
 /* ==================================================

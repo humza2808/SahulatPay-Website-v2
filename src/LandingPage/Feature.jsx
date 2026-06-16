@@ -136,7 +136,7 @@ const y3 = useTransform(progress3, [0.5, 0.9], ["0px", "40px"]);
               mainHeading="Lifestyle"
               contentHeading="Wallet for Every Mood"
               contentText="Whether you're a foodie, traveler, gamer, or just chillin' at home, SahulatPay adapts. Your cash? Organized and under control. You're spending? Smart and on point. Your lifestyle? Covered. Your vibes? Always thriving."
-              Explore="Explore smart savings"
+              Explore="Explore more"
               bgColor="#ffddc4"
               isDesktop={isDesktop}
             />

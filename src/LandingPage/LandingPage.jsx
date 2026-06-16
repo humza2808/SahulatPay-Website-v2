@@ -105,6 +105,8 @@ export default function LandingPage() {
 
 function FirstComponent() {
   const isDesktop = useIsDesktop();
+  const isMobile = !isDesktop;  // ✅ yeh add karo
+
 
   const heroBgMotion = isDesktop
     ? {
@@ -165,35 +167,66 @@ function FirstComponent() {
           transformOrigin: "center",
         }}
       />
-
+      
       <div className="hero-wrapper-content">
-        <div className="header">
-          <motion.div className="cpm-1" {...textMotion}>
-            <div className="hero-main-text">
-              <p className="title">
-                One Tap, <br />
-                Your <strong>Everyday Payments</strong>
-                <br />
-                Always In Control
-              </p>
-            </div>
+  <div className="header">
+    <motion.div className="cpm-1" {...textMotion}>
 
-            <div className="hero-subtitle">
-              <p className="subtitle">
-                SahulatPay helps you pay,
-                <br />
-                save, send, and manage your
-                <br />
-                money effortlessly.
-              </p>
-            </div>
-          </motion.div>
-        </div>
+      {/* Mobile pe title pehle, phir subtitle */}
+      {isMobile ? (
+        <>
+        <div className="mobile">
+          <div className="hero-main-text">
+            <p className="title">
+              One Tap, <br />
+              Your <strong>Everyday Payments</strong>
+              <br />
+              Always In Control
+            </p>
+          </div>
 
-        <motion.div className="hero-brand-name" {...brandMotion}>
-          <h1>SAHULATPAY</h1>
-        </motion.div>
-      </div>
+          <div className="hero-subtitle">
+            <p className="subtitle">
+              SahulatPay helps you pay,
+              <br />
+              save, send, and manage your
+              <br />
+              money—effortlessly.
+            </p>
+          </div>
+          </div>
+        </>
+      ) : (
+        /* Desktop — same purana layout */
+        <>
+          <div className="hero-main-text">
+            <p className="title">
+              One Tap, <br />
+              Your <strong>Everyday Payments</strong>
+              <br />
+              Always In Control
+            </p>
+          </div>
+
+          <div className="hero-subtitle">
+            <p className="subtitle">
+              SahulatPay helps you pay,
+              <br />
+              save, send, and manage your
+              <br />
+              money—effortlessly.
+            </p>
+          </div>
+        </>
+      )}
+
+    </motion.div>
+  </div>
+
+  <motion.div className="hero-brand-name" {...brandMotion}>
+    <h1>SAHULATPAY</h1>
+  </motion.div>
+</div>
     </motion.div>
   );
 }
@@ -509,33 +542,6 @@ function ZoomHeroIntro() {
       </motion.div>
     </section>
 
-
-//     <section ref={zoomRef} className="zoom-hero-wrapper">
-//   <motion.div className="zoom-hero-sticky" {...stickyMotion}>
-//     <motion.div
-//       className="zoom-hero-card"
-//       style={
-//         isDesktop
-//           ? {
-//               width,
-//               height,
-//               borderRadius,
-//             }
-//           : undefined
-//       }
-//     >
-//       <div className="zoom-video vimeo-video">
-//         <iframe
-//           src="https://player.vimeo.com/video/1198748653?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1&background=1"
-//           frameBorder="0"
-//           allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
-//           referrerPolicy="strict-origin-when-cross-origin"
-//           title="#Final"
-//         />
-//       </div>
-//     </motion.div>
-//   </motion.div>
-// </section>
   );
 }
 
