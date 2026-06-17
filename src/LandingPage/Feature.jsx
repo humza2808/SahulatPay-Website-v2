@@ -5,7 +5,8 @@ import "../Styles/Feature.css";
 import img1 from "../Assets/img1.png";
 import img2 from "../Assets/img2.png";
 import img3 from "../Assets/img3.png";
-import img4 from "../Assets/img4.jpeg";
+import img4 from "../Assets/img4.png";
+import arrowImg from "../Assets/button-arrow.png";
 
 function useIsDesktop() {
   const [isDesktop, setIsDesktop] = useState(() => {
@@ -36,21 +37,6 @@ export default function FeatureCard() {
   const { scrollYProgress: progress2 } = useScroll({ target: targetRef2, offset: ["start start", "end end"] });
   const { scrollYProgress: progress3 } = useScroll({ target: targetRef3, offset: ["start start", "end end"] });
 
-  // const scale1 = useTransform(progress1, [0.25, 0.8], [1, 0.88]);
-  // const scale2 = useTransform(progress2, [0.25, 0.8], [1, 0.88]);
-  // const scale3 = useTransform(progress3, [0.25, 0.8], [1, 0.88]);
-
-  // const rotateX1 = useTransform(progress1, [0.25, 0.9], ["0deg", "14deg"]);
-  // const rotateX2 = useTransform(progress2, [0.25, 0.9], ["0deg", "14deg"]);
-  // const rotateX3 = useTransform(progress3, [0.25, 0.9], ["0deg", "14deg"]);
-
-  // const rotateZ1 = useTransform(progress1, [0.25, 0.9], ["0deg", "-3.8deg"]);
-  // const rotateZ2 = useTransform(progress2, [0.25, 0.9], ["0deg", "3.8deg"]);
-  // const rotateZ3 = useTransform(progress3, [0.25, 0.9], ["0deg", "-3.8deg"]);
-
-  // const y1 = useTransform(progress1, [0.25, 0.9], ["0px", "40px"]);
-  // const y2 = useTransform(progress2, [0.25, 0.9], ["0px", "40px"]);
-  // const y3 = useTransform(progress3, [0.25, 0.9], ["0px", "40px"]);
 
   const scale1 = useTransform(progress1, [0.5, 0.9], [1, 0.88]);
 const scale2 = useTransform(progress2, [0.5, 0.9], [1, 0.88]);
@@ -176,7 +162,7 @@ function HighlightSection({
                 <p>{contentText}</p>
                 <button className="explore-btn">
                   <span className="btn-text">{Explore}</span>
-                  <span className="arrow-box">→</span>
+                  <span className="arrow-box"><img src={arrowImg} alt="preview" className="button-arrow" /></span>
                 </button>
               </>
             )}
@@ -207,7 +193,7 @@ function HighlightSection({
           <p>{contentText}</p>
           <button className="explore-btn">
             <span className="btn-text">{Explore}</span>
-            <span className="arrow-box">→</span>
+            <span className="arrow-box"><img src={arrowImg} alt="preview" className="button-arrow" /></span>
           </button>
         </div>
       )}

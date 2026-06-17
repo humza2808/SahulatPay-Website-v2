@@ -1006,15 +1006,20 @@ justify-content: end;
 
 /* ARROW BUTTON */
 .arrow-btn {
-  width: 70px;
-  height: 60px;
+
   border-radius: 10px;
   border: none;
-  font-size: 24px;
   font-weight: bolder;
   cursor: pointer;
   transition: 0.3s ease;
+  background-color: #ffffff;
+  padding: 10px 18px;
 }
+.button-arrow{
+  height: 1.4rem;
+
+}
+
 
 .arrow-btn:hover {
   transform: translateX(5px);

@@ -1,6 +1,24 @@
 import React, { useRef, useState } from "react";
+import { motion, useInView } from "framer-motion";
 import emailjs from "@emailjs/browser";
 import arrowImg from "../Assets/up-arrow.png";
+
+
+function Reveal({ children, delay = 0 }) {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, amount: 0.2 });
+
+  return (
+    <motion.div
+      ref={ref}
+      initial={{ opacity: 0, y: 30 }}
+      animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
+      transition={{ duration: 0.4, ease: "easeOut", delay }}
+    >
+      {children}
+    </motion.div>
+  );
+}
 
 export default function ReusableContactSection({
   leftVerticalText = "Get in touch",
@@ -71,13 +89,13 @@ export default function ReusableContactSection({
           {/* LEFT CONTENT */}
           <div className="cta-left-content">
             <div className="content-inner">
-              <h2>{heading}</h2>
-              <p>{description}</p>
+              <Reveal><h2>{heading}</h2></Reveal>
+              <Reveal><p>{description}</p></Reveal>
             </div>
           </div>
 
           {/* RIGHT FORM */}
-          <div className="cta-right-form">
+          <Reveal><div className="cta-right-form">
             <form
               className="contact-form"
               ref={formRef}
@@ -171,7 +189,7 @@ export default function ReusableContactSection({
                 {status === "sending" ? "Sending..." : submitText}
               </button>
             </form>
-          </div>
+          </div></Reveal>
         </div>
 
         {/* RIGHT VERTICAL */}

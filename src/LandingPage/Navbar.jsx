@@ -4,6 +4,7 @@ import { Link, useNavigate } from "react-router-dom";
 import NavImg from "../Assets/Nav-img.svg";
 import NavImgWhite from "../Assets/Nav-img-white.svg";
 import "../Styles/Navbar.css";
+import CloseIcon from "../Assets/close.png";
 
 function useIsMobile() {
   
@@ -89,29 +90,6 @@ const navbarY = 40;
 
 
 
-
-
-
-    //   const darkSections = [
-        // document.querySelector(".footer"),
-        // document.querySelector(".services-section"),
-        // document.querySelector(".what-section"),
-        // document.querySelector(".people-section"),
-        // document.querySelector(".random"),
-    //   ];
-
-    //   let isDark = false;
-    //   darkSections.forEach((section) => {
-    //     if (!section) return;
-    //     const rect = section.getBoundingClientRect();
-    //     if (rect.top <= 80 && rect.bottom >= 80) {
-    //       isDark = true;
-    //     }
-    //   });
-
-    //   setLogoDark(isDark);
-    // };
-
     window.addEventListener("scroll", handleScroll);
     handleScroll();
     return () => window.removeEventListener("scroll", handleScroll);
@@ -142,7 +120,7 @@ const navbarY = 40;
             </button>
           ) : (
             <button className="menu-btn" onClick={toggleMenu}>
-              <span className="menu-icon menu-icon-close">x</span>
+              <span className="menu-icon menu-icon-close"><img src={CloseIcon} alt="preview" className="closeIcon" /></span>
               CLOSE
             </button>
           )}
@@ -171,7 +149,7 @@ const navbarY = 40;
           {isMobile ? (
             <button className="hamburger-btn" onClick={toggleMenu}>
               {menuOpen ? (
-                <span className="hamburger-icon">✕</span>
+                <span className="hamburger-icon"><img src={CloseIcon} alt="preview" className="closeIcon" /></span>
               ) : (
                 <span className="hamburger-icon">≡</span>
               )}
@@ -208,7 +186,7 @@ const navbarY = 40;
                 rotate: transitioning ? 1 : 8,
                 clipPath: transitioning
                   ? "polygon(0 0%, 100% 0%, 100% 0%, 0 100%)"
-                  : "polygon(0 0%, 100% 0%, 90% 100%)",
+                  : "polygon(0 0%, 100% 0%, 80% 100%)",
               }}
               transition={{ duration: 0.8, ease: "easeInOut" }}
               style={{ transformOrigin: "top left" }}

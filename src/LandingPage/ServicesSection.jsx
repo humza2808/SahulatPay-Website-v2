@@ -12,7 +12,6 @@ const services = [
   { name: "Credit Cards", logo: "./assets/ServiceImg/Icon-07.webp" },
   { name: "Loans", logo: "./assets/ServiceImg/Icon-08.webp" },
   { name: "Insurance", logo: "./assets/ServiceImg/Icon-09.webp" },
-  { name: "Rent", logo: "./assets/ServiceImg/Icon-10.webp" },
   { name: "School Fees", logo: "./assets/ServiceImg/Icon-11.webp" },
   { name: "College Fees", logo: "./assets/ServiceImg/Icon-12.webp" },
   { name: "Tolls", logo: "./assets/ServiceImg/Icon-13.webp" },

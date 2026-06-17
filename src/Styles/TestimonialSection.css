@@ -91,12 +91,25 @@ padding: 80px 60px;
   background-color: #ffffff;
   padding: 12px 16px;
   border-radius: 12px;
-  font-size: 20px;
   cursor: pointer;
   border: none;
   color: black;
 }
+.next-btn-arrow{
+  height: 22px;
+}
+.back-btn-arrow{
+    height: 22px;
 
+}
+.left:hover{
+    transform: translateX(-3px);
+  transition: transform 0.3s ease;
+}
+.right:hover {
+  transform: translateX(3px);
+  transition: transform 0.3s ease;
+}
 .right {
   margin-left: 15px;
 }
@@ -104,7 +117,7 @@ padding: 80px 60px;
 .num-controls {
   font-size: 14px;
   font-weight: 500;
-  margin-left: 220px;
+  margin-left: 12rem;
 }
 
 .door {
@@ -231,10 +244,15 @@ padding: 80px 60px;
 .btn-controls {
   padding: 0.75rem 1rem;
   border-radius: 0.75rem;
-  font-size: 1.25rem;
   flex-shrink: 0;
 }
+.next-btn-arrow{
+  height: 20px;
+}
+.back-btn-arrow{
+    height: 20px;
 
+}
 .right {
   margin-left: 0;
 }
@@ -345,14 +363,19 @@ height: 30rem;
 }
 
 .btn-controls {
-  padding: 0.75rem 1rem;
+  /* padding: 0.75rem 1rem; */
   border-radius: 0.75rem;
-  font-size: 1.25rem;
   flex-shrink: 0;
 }
+.next-btn-arrow{
+  height: 18px;
+}
+.back-btn-arrow{
+    height: 18px;
 
+}
 .right {
-  margin-left: 0;
+  margin-left: 4px;
 }
 
 .num-controls {
@@ -456,14 +479,19 @@ height: 30rem;
 }
 
 .btn-controls {
-  padding: 0.75rem 1rem;
+  /* padding: 0.75rem 1rem; */
   border-radius: 0.75rem;
-  font-size: 1.25rem;
   flex-shrink: 0;
 }
+.next-btn-arrow{
+  height: 16px;
+}
+.back-btn-arrow{
+    height: 16px;
 
+}
 .right {
-  margin-left: 0;
+  margin-left: 4px;
 }
 
 .num-controls {

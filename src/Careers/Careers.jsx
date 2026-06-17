@@ -34,7 +34,19 @@ const [isLoaded, setIsLoaded] = useState(false);
         heading="Build your future with us"
         description={`We are always looking for passionate, creative, and driven people to join our team. If you want to work on meaningful projects and grow in a collaborative environment, we’d love to hear from you.`}
         reasonLabel="Department"
-        reasonOptions={["Design", "Development", "Marketing", "HR"]}
+        // reasonOptions={["Design", "Development", "Marketing", "HR", "Operations", "Product", "Project", "Others"]}
+        reasonOptions={[
+  "Design & Creative",
+  "Development & Technology",
+  "Marketing & Growth",
+  "Human Resources",
+  "Operations",
+  "Product Management",
+  "Project Management",
+  "Sales & Business Development",
+  "Customer Support",
+  "Other"
+]}
         showFileUpload={true}
         fileTitle="UPLOAD RESUME"
         fileNote="PDF and JPG only. Max file size: 500KB"

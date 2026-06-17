@@ -274,6 +274,7 @@ Third component
   color: #fff;
 }
 
+
 .bottom-text {
   width: 400px;
   font-size: 20px;
@@ -515,37 +516,38 @@ Yahan sirf responsive layout control hai.
   background-image: url("../Assets/home-bg-img.png");
   background-size: cover;
   background-repeat: no-repeat;
-  /* background-position: cover; */
-  background-position: 57%;
+  background-position: 58%;
   z-index: 0;
 }
   .mobile {
-    height: 60vh;
+    height: 58vh;
      width: 100% !important;
     display: flex;
+    /* gap: 0.4rem; */
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
+    /* background-color: #e0ff98; */
   }
 
   .hero-main-text .title {
     font-size: 2.2rem; /* smaller than desktop */    
-    line-height: 1.3;
+    line-height: 1.1;
 
   }
 
   .hero-subtitle .subtitle {
-    font-size: 1.7rem;
-    line-height: 1.3;
+    font-size: 1.5rem;
+    line-height: 1.1;
     color: #444;
-    padding-bottom: 0.5rem;
+    padding-bottom: 1.5rem;
 
   }
 
   /* Hide desktop-only elements if needed */
   .cpm-1 {
     flex-direction: column;
-    gap: 1.5rem;
+    /* gap: 1.2rem; */
   }
 
   .hero-brand-name h1 {
@@ -1017,7 +1019,7 @@ border-radius: 8px;
   .bottom-text {
     width: 100%;
     font-size: 20px;
-    line-height: 1.35;
+    line-height: 1.2;
   }
 
   .nav-controls {

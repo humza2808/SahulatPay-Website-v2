@@ -3,6 +3,7 @@ import { motion ,AnimatePresence  } from "framer-motion";
 import { useRef , useState,useEffect } from "react";
 import {ReactLenis} from "lenis/react" 
 import { useNavigate } from "react-router-dom";
+import arrowImg from "../Assets/button-arrow.png";
 
 
 import Navbar from '../LandingPage/Navbar';
@@ -55,23 +56,6 @@ function AboutFirstComponent(){
 
 <motion.div
   className="abous-us-home"
-  // initial={{
-  //   y: 400,          // neeche se start
-  //   scale:2,      // small start
-  //   opacity: 0
-  // }}
-  // animate={{
-  //   y: 0,
-  //   scale: 1,
-  //   opacity: 1
-  // }}
-  // transition={{
-  //   type: "spring",
-  //   stiffness: 80,
-  //   damping: 16,
-  //   duration: 1.8,
-  //   delay:0.8
-  // }}
   initial={{ opacity: 0, scale: 4 }} // start small and transparent
   animate={{ opacity: 1, scale: 1 ,}}   // grow to full size
 transition={{ type: "tween", duration:0.9, ease: "easeIn", delay: 1 }}
@@ -389,7 +373,7 @@ function JoinOurTeam() {
           </div>
             <div className="join-apply">
               <span>Apply here</span>
-              <button className="arrow-btn" onClick={() => navigate("/Careers")}>→</button>
+              <button className="arrow-btn" onClick={() => navigate("/Careers")}><img src={arrowImg} alt="preview" className="button-arrow" /></button>
             </div>
 
       </div>

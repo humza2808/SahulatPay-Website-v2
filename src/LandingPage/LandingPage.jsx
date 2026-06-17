@@ -15,14 +15,14 @@ import FeatureCard from "./Feature.jsx";
 
 //Third Component images
 // Desktop images
-import Bg1 from "../Assets/SendMoney.jpeg";
-import Bg2 from "../Assets/billPayments.jpeg";
-import Bg3 from "../Assets/scanTopay.jpeg";
+import Bg1 from "../Assets/SendMoney.jpg";
+import Bg2 from "../Assets/billPayments.jpg";
+import Bg3 from "../Assets/scanTopay.jpg";
 
 // Mobile images
-import Bg1Mobile from "../Assets/CropSendMoney.jpeg";
-import Bg2Mobile from "../Assets/CropbillPayments.jpeg";
-import Bg3Mobile from "../Assets/CropscanTopay.jpeg";
+import Bg1Mobile from "../Assets/CropSendMoney.jpg";
+import Bg2Mobile from "../Assets/CropbillPayments.jpg";
+import Bg3Mobile from "../Assets/CropscanTopay.jpg";
 
 /*
   Desktop par Framer Motion ON rahega.
@@ -108,6 +108,8 @@ function FirstComponent() {
   const isMobile = !isDesktop;  // ✅ yeh add karo
 
 
+
+  //Framer motion animation for mobile and desktop
   const heroBgMotion = isDesktop
     ? {
         initial: { opacity: 0, scale: 3 },
@@ -120,38 +122,47 @@ function FirstComponent() {
         },
       }
     : {
-        initial: false,
-        animate: false,
-        transition: { duration: 0 },
+        initial: { opacity: 0, scale: 6 },
+        animate: { opacity: 1, scale: 1 },
+        transition: {
+          type: "tween",
+          duration: 0.5,
+          ease: "easeOut",
+          delay: 1,
+        },
       };
+
+
+  //Framer motion animation for mobile and desktop
 
   const textMotion = isDesktop
-    ? {
-        initial: { opacity: 0, y: 40 },
-        animate: { opacity: 1, y: 0 },
-        transition: { duration: 0.5, delay: 1 },
-      }
-    : {
-        initial: false,
-        animate: false,
-        transition: { duration: 0 },
-      };
+
+      ? {
+      initial: { opacity: 0, y: 40 },
+      animate: { opacity: 1, y: 0 },
+      transition: { duration: 0.5, delay: 1 },
+    }
+  : {
+      initial: { opacity: 0, y: 30 },  // ✅ mobile animation
+      animate: { opacity: 1, y: 0 },
+      transition: { duration: 0.6, ease: "easeOut", delay: 0.3 },
+    };
+
+
+  //Framer motion animation for mobile and desktop
 
   const brandMotion = isDesktop
-    ? {
-        initial: { opacity: 0, y: 100 },
-        animate: { opacity: 1, y: 0 },
-        transition: {
-          duration: 0,
-          delay: 0,
-          ease: [0.16, 1, 0.3, 1],
-        },
-      }
-    : {
-        initial: false,
-        animate: false,
-        transition: { duration: 0 },
-      };
+
+      ? {
+      initial: { opacity: 0, y: 100 },
+      animate: { opacity: 1, y: 0 },
+      transition: { duration: 0, delay: 0, ease: [0.16, 1, 0.3, 1] },
+    }
+  : {
+      initial: { opacity: 0, y: 80 },  // ✅ mobile animation
+      animate: { opacity: 1, y: 0 },
+      transition: { duration: 0.6, ease: "easeOut", delay: 0.5 },
+    };
 
   return (
     <motion.div className="hero-wrapper">
